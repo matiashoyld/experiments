@@ -3,230 +3,140 @@
   "rank": 1,
   "kept": true,
   "score": 9,
-  "topic": "frontier-ai",
-  "author": "DarioAmodei",
-  "via": "jasoncrawford",
-  "text": "No, I do not believe that we should “surrender human free will” to AI systems, and it’s absurd to suggest that I do. I have written hundreds",
-  "why": "Dario Amodei's substantive, philosophical pushback on AI governance and human agency. Essential frontier AI reading."
+  "topic": "ai-essays",
+  "author": "emollick",
+  "via": null,
+  "text": "I wrote about the biggest gap in using AI in firms: it is primarily a single-player experience in a world of organizations that are built ar",
+  "why": "Ethan Mollick on the critical gap in enterprise AI: bridging the single-player AI experience with multiplayer organizational workflows."
  },
  {
   "rank": 2,
   "kept": true,
   "score": 9,
-  "topic": "parenting-education",
-  "author": "carolynwilsonSF",
-  "via": "C_Hendrick",
-  "text": "“The coming revolution in education is not coming from AI but from increasing parental agency in how their children are educated. AI will ju",
-  "why": "Hits your exact intersection: AI accelerating parental agency and fundamentally reshaping educational models."
+  "topic": "frontier-ai",
+  "author": "DarioAmodei",
+  "via": "Noahpinion",
+  "text": "In We Must Pace the Frontier , I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now written a second",
+  "why": "Anthropic's CEO proposes a speed limit on recursive self-improvement and lays out 5 principles for AI legislation."
  },
  {
   "rank": 3,
   "kept": true,
-  "score": 8,
-  "topic": "ai-essays",
-  "author": "matthuang",
-  "via": "WillManidis",
-  "text": "Much of the debate about humanity’s economic future—between saturationists and singularists/log-extrapolators—seems likely to be resolved by",
-  "why": "Excellent philosophical framing of AI's spiritual impact: handoverists vs humanists and the need for new ideologies."
+  "score": 9,
+  "topic": "ai-engineering",
+  "author": "xeophon",
+  "via": "HamelHusain",
+  "text": "I talked with @HamelHusain and @BEBischof about evals, was so much fun!! Posted Nov 30, 2026 at 8:47PM",
+  "why": "Essential deep dive into the eval-industrial complex and the methodological rigor needed to actually trust AI benchmarks."
  },
  {
   "rank": 4,
   "kept": true,
-  "score": 8,
-  "topic": "frontier-ai",
-  "author": "swyx",
+  "score": 9,
+  "topic": "tools-for-thought",
+  "author": "dwarkesh_sp",
   "via": null,
-  "text": "any prizes for guessing whos next Posted Nov 25, 2026 at 10:24PM",
-  "why": "High-signal curation from a favorite author synthesizing the latest in AI math proofs and lab movements."
+  "text": "I’ve been thinking about why writing is so painfully slow. If I have some high-level understanding of a topic, I can talk effortlessly about",
+  "why": "Dwarkesh Patel on the painful, necessary process of writing as a SAT solver for your own unexamined beliefs."
  },
  {
   "rank": 5,
   "kept": true,
-  "score": 8,
-  "topic": "tools-for-thought",
-  "author": "danshipper",
+  "score": 9,
+  "topic": "frontier-ai",
+  "author": "andy_matuschak",
   "via": null,
-  "text": "if you want to improve how you operate at work there’s no better time than now!! have been floored by how @bran_don_gell has used his dot to",
-  "why": "Fascinating applied AI use case: using an LLM to analyze meetings and Slack to actively coach executive communication."
+  "text": "Thought I'd share my quick working notes on \"We Must Pace the Frontier, Part 2\": I am glad to be in the timeline where one of the frontier l",
+  "why": "Excellent, substantive critique of Anthropic's pacing strategy, questioning the logic of accelerating capabilities to ensure safety."
  },
  {
   "rank": 6,
   "kept": true,
-  "score": 7,
-  "topic": "contemplative",
-  "author": "themarginalian",
+  "score": 9,
+  "topic": "ai-engineering",
+  "author": "HamelHusain",
   "via": null,
-  "text": "The paradox of \"finding yourself\" themarginalian.org/2017/06/07/rob… Posted Nov 26, 2026 at 12:03AM",
-  "why": "A timeless, contemplative piece on the paradox of 'finding yourself'—great intentional living counterweight."
+  "text": "This is a good post about benchmarks, especially about all the tradeoffs and judgment calls you need to make when designing one. Super fun r",
+  "why": "Fascinating breakdown of the messy tradeoffs and judgment calls required to build a genuinely useful AI benchmark."
  },
  {
   "rank": 7,
   "kept": true,
-  "score": 7,
+  "score": 9,
   "topic": "ai-engineering",
-  "author": "mitsuhiko",
+  "author": "_philschmid",
   "via": null,
-  "text": "Good idea! Before I could even mention it internally @petrroll already added it! x.com/mitchellh/stat… Posted Nov 25, 2026 at 11:25PM",
-  "why": "Deeply technical but highly relevant builder-craft: a new terminal protocol for AI agents to resume programs."
+  "text": "Since the OpenAI and Hugging Face incident , multi-agent collaboration has become one of the hottest topics in AI. Until recently, most setu",
+  "why": "Excellent architectural breakdown of how AI agent swarms actually work in practice, from coordinators to verifiers."
  },
  {
   "rank": 8,
   "kept": true,
-  "score": 7,
-  "topic": "econ-progress",
-  "author": "mattyglesias",
-  "via": "Noahpinion",
-  "text": "in the sense that the core goal of the environmental movement is to prevent all visible change to the landscape NEPA is a cornerstone of env",
-  "why": "Strong progress-studies piece on how NEPA prevents visible change rather than protecting the environment."
+  "score": 9,
+  "topic": "frontier-ai",
+  "author": "TheZvi",
+  "via": null,
+  "text": "OpenAI and Chief Scientist Jakub Pachocki propose a central measure of the intelligence of frontier models: Base model log-perplexity, essen",
+  "why": "Deep analysis of OpenAI's decision to publish pretraining perplexity as a metric for AI capabilities and pacing."
  },
  {
   "rank": 9,
   "kept": true,
-  "score": 7,
-  "topic": "contemplative",
-  "author": "themarginalian",
+  "score": 8,
+  "topic": "agency",
+  "author": "jasoncrawford",
   "via": null,
-  "text": "Doris Lessing was 14 when she dropped out of school and 88 when she won the Nobel Prize. Her timeless, increasingly timely meditation on bre",
-  "why": "Doris Lessing on breaking free from the prisons we choose to live inside. Excellent contemplative reading."
+  "text": "I was surprised to learn that Napoleon was very popular among Americans in the early 1800s. J. P. Morgan, the great banker, wrote a high sch",
+  "why": "Great historical framing of Napoleon as the ultimate case study in extreme agency and manufacturing reality."
  },
  {
   "rank": 10,
   "kept": true,
-  "score": 5,
-  "topic": "frontier-ai",
-  "author": "konstiwohlwend",
-  "via": "Noahpinion",
-  "text": "i think i found some clues to back these rumors! Fable 5.2 safeguards block anything related to \"prove whether factorization in P\". other cr",
-  "why": "Interesting frontier AI rumor regarding cryptography, but too speculative to be essential today."
+  "score": 8,
+  "topic": "ai-engineering",
+  "author": "latentspacepod",
+  "via": "swyx",
+  "text": "People gave coding agents the wiring diagram of a fruit fly. Then came Minecraft, Beat Saber, and Bitcoin demos. The map itself took about a",
+  "why": "Fascinating Latent Space deep dive into how AI is being used to map the connectome of a fruit fly brain."
  },
  {
   "rank": 11,
   "kept": false,
-  "score": 5,
-  "topic": "econ-progress",
-  "author": "Noahpinion",
+  "score": 8,
+  "topic": "ai-engineering",
+  "author": "vaibcode",
   "via": null,
-  "text": "Hell yeah!! Posted Nov 25, 2026 at 11:18PM",
-  "why": "Local YIMBY news; relevant to abundance but lacks the depth of a long-form essay."
+  "text": "we're gonna see more programming languages than ever before Posted Nov 30, 2026 at 5:18PM",
+  "why": "Fascinating concept: a new programming language optimized for AI agent authoring and formal verification, not human ergonomics."
  },
  {
   "rank": 12,
   "kept": false,
-  "score": 4,
-  "topic": "parenting-education",
-  "author": "rpondiscio",
-  "via": "C_Hendrick",
-  "text": "This demonstrates something I’ve observed for a while now: Americans’ relationship with school and education is in play. We are failing to r",
-  "why": "Duplicate of the excellent C_Hendrick education take surfaced in another tweet."
+  "score": 8,
+  "topic": "ai-essays",
+  "author": "awilkinson",
+  "via": null,
+  "text": "Even typing this makes me squirm a little, because I’ve spent the last twenty years building, buying, and holding internet and software busi",
+  "why": "Provocative essay arguing that AI is destroying the traditional SaaS business model and its high-margin moats."
  },
  {
   "rank": 13,
   "kept": false,
-  "score": 4,
-  "topic": "frontier-ai",
-  "author": "alexolegimas",
-  "via": "Noahpinion",
-  "text": "I’m so grateful that heads of AI labs are willing to carefully clarify and argue their positions publicly like this. The below from Dario is",
-  "why": "Duplicate pointer to the Dario Amodei essay already surfaced."
+  "score": 8,
+  "topic": "parenting-education",
+  "author": "C_Hendrick",
+  "via": null,
+  "text": "\"The Enjoy-Able Effect\": People who enjoy an activity rate themselves as better at it, regardless of how good they are. Enjoyment is treated",
+  "why": "Fascinating learning science finding: people treat enjoyment of an activity as evidence of expertise, which is often false."
  },
  {
   "rank": 14,
   "kept": false,
-  "score": 4,
-  "topic": "econ-progress",
-  "author": "JerusalemDemsas",
-  "via": "Noahpinion",
-  "text": "Argument-mogged by @JosephPolitano . theargumentmag.com/p/democracies-… Posted Nov 25, 2026 at 5:36PM",
-  "why": "Culture-war adjacent political argument; lacks the depth of your preferred econ-progress pieces."
- },
- {
-  "rank": 15,
-  "kept": false,
-  "score": 3,
-  "topic": "frontier-ai",
-  "author": "SemiAnalysis_",
-  "via": "dylan522p",
-  "text": "GPT-6.2 Astra debuts at the top of the GDPx leaderboard scoring 19.3%, ahead of Claude Fable 5.2 at 16.4%. Gemini 4 Neon, the model of the m",
-  "why": "Pure benchmark announcement and hype without substantive analysis."
- },
- {
-  "rank": 16,
-  "kept": false,
-  "score": 3,
-  "topic": "builders-craft",
-  "author": "simonsarris",
-  "via": null,
-  "text": "There is one! It's subtle until I get more photos. The ideal is to get raws to re-render in several presets. If you click the preset changes",
-  "why": "Minor website update announcement; lacks builder-craft depth."
- },
- {
-  "rank": 17,
-  "kept": false,
-  "score": 3,
-  "topic": "rationality",
-  "author": "jayvanbavel",
-  "via": "Noahpinion",
-  "text": "Americans value “Freedom” (+87% net positive), “Liberty” (+80%), and “Community” (+79%) They despise authoritarianism (–40%) And many of the",
-  "why": "Surface-level polling data without deep sociological or economic analysis."
- },
- {
-  "rank": 18,
-  "kept": false,
-  "score": 2,
-  "topic": "econ-progress",
-  "author": "kane",
-  "via": "Noahpinion",
-  "text": "Since Congressman @RoKhanna has started slopulist posting again, I updated rokhanna.money Since Sept, he's filed 72 pgs of financial transac",
-  "why": "Political dunking and rage-bait; lacks substantive economic analysis."
- },
- {
-  "rank": 19,
-  "kept": false,
-  "score": 2,
-  "topic": "builders-craft",
-  "author": "strangestloop",
-  "via": "visakanv",
-  "text": "Next week, @threadapalooza begins! Threadapalooza is an annual event that runs in December where tweeters write 100 tweets on a topic of the",
-  "why": "Creator-economy and Twitter-meta content; falls into anti-taste."
- },
- {
-  "rank": 20,
-  "kept": false,
-  "score": 2,
-  "topic": "rationality",
-  "author": "GaryMarcus",
-  "via": null,
-  "text": "serious question: for those critiquing my carefully qualified partial support of @QualiaQuanta ,  why was this tweet was so hard to understa",
-  "why": "Twitter drama and defensive posting; lacks substantive signal."
- },
- {
-  "rank": 21,
-  "kept": false,
-  "score": 2,
-  "topic": "ai-engineering",
-  "author": "ajkemps",
-  "via": "thorstenball",
-  "text": "Amp has been free if you BYOI for months now. And you get free orb hours upon signup, and a $20/month sub covers more orb hours than 90% of ",
-  "why": "Pure product pricing announcement."
- },
- {
-  "rank": 22,
-  "kept": false,
-  "score": 1,
-  "topic": "rationality",
-  "author": "Noahpinion",
-  "via": null,
-  "text": "Your browser does not support the video tag. Posted Nov 25, 2026 at 11:27PM",
-  "why": "Trash news with zero relevance to your core interests."
- },
- {
-  "rank": 23,
-  "kept": false,
-  "score": 1,
-  "topic": "rationality",
-  "author": "GaryMarcus",
-  "via": null,
-  "text": "retweeting for those who are again lying about what i actually said  🙄 Posted Nov 25, 2026 at 9:21PM",
-  "why": "More Twitter drama and defensive quote-tweeting."
+  "score": 8,
+  "topic": "agency",
+  "author": "ljin18",
+  "via": "anuatluru",
+  "text": "The arc of my time in technology has been a journey in shedding a certain naïveté about how the world changes. For much of my career, I was ",
+  "why": "A thoughtful, mature reflection on the limits of technological solutionism and the hard reality of systemic change."
  }
 ]
