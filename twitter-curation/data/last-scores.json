@@ -2,901 +2,1041 @@
  {
   "rank": 1,
   "kept": true,
-  "score": 9,
-  "topic": "ai-essays",
-  "author": "ramez",
-  "via": "Noahpinion",
-  "text": "This is an extremely thoughtful read from @boazbaraktcs . I love the concepts that AI can boost our resilience to all sorts of threats, incl",
-  "why": "Scott Alexander hosting Boaz Barak on AI trajectory and human resilience. Top-tier philosophical essay."
+  "score": 10,
+  "topic": "ai-engineering",
+  "author": "swyx",
+  "via": null,
+  "text": "**🆕 The Case for AI Systems Engineering latent.space/p/aisys/ acgK \"Software is solved\" \"Taste is the bottleneck\" \"Ambition is the bottlenec",
+  "why": "Swyx's definitive essay arguing for a rigorous systems engineering approach to AI, moving past hype."
  },
  {
   "rank": 2,
   "kept": true,
   "score": 9,
-  "topic": "ai-engineering",
-  "author": "Vtrivedy10",
+  "topic": "ai-essays",
+  "author": "Noahpinion",
   "via": null,
-  "text": "fun story for my multi-agent-system friends - i was hacking on some evals to research MAS harness design guess what consistently cut wall cl",
-  "why": "Incredible technical insight on multi-agent systems: banning private DMs improved performance by 30%."
+  "text": "We tend to measure human intelligence in terms of speed and pattern recognition accuracy, since these are the dimensions along which humans ",
+  "why": "Vitalik's deep dive into how AI does math, highlighting its superhuman working memory over speed."
  },
  {
   "rank": 3,
   "kept": true,
   "score": 9,
-  "topic": "frontier-ai",
-  "author": "clipsbyaditi",
-  "via": "dwarkesh_sp",
-  "text": "Dwarkesh Patel: If every lab had to release its best AI, losing the race wouldn't mean losing the future \"I'm worried that the company or co",
-  "why": "Dwarkesh Patel with a profound take on AI race dynamics, superintelligence, and deployment strategies."
+  "topic": "ai-essays",
+  "author": "tafphorisms",
+  "via": "simonw",
+  "text": "The average person's experience of AI is so wildly different from the tech enthusiast's that it's difficult to put into words. My partner us",
+  "why": "A brilliant, grounded look at how enterprise sandboxing makes state-of-the-art AI useless for average workers."
  },
  {
   "rank": 4,
   "kept": true,
-  "score": 8,
+  "score": 9,
   "topic": "ai-engineering",
-  "author": "sh_reya",
+  "author": "eugeneyan",
   "via": null,
-  "text": "The simple reason we currently do not have trace analytics solutions is: the growth in model capabilities has been outpacing the need to man",
-  "why": "Excellent technical depth on why trace analytics is so hard for AI agents and LLM systems."
+  "text": "some of the most cited public benchmarks are bad, and i don’t know what do do about it from the ~20 evals i dug into, there are issues like ",
+  "why": "Eugene Yan detailing specific methodological failures in public AI benchmarks and proposing solutions."
  },
  {
   "rank": 5,
   "kept": true,
-  "score": 8,
-  "topic": "frontier-ai",
-  "author": "emollick",
+  "score": 9,
+  "topic": "parenting-education",
+  "author": "sh_reya",
   "via": null,
-  "text": "In math, the pace of discovery is over the Dario Line. He predicted 50-100 years of scientific progress in 5-10 years. This estimate suggest",
-  "why": "Ethan Mollick highlighting the staggering 25 years of math progress in 6 months. High signal."
+  "text": "Neat. In particular I am inspired by (1) normalizing what prompts to use, (2) explaining what to tell Claude not to do, (3) clearly describi",
+  "why": "Brilliant thoughts on how AI forces us to rethink computer science pedagogy and what we actually teach students."
  },
  {
   "rank": 6,
   "kept": true,
-  "score": 8,
-  "topic": "ai-essays",
-  "author": "krishnanrohit",
+  "score": 9,
+  "topic": "econ-progress",
+  "author": "emollick",
   "via": null,
-  "text": "The inability to imagine in sufficient detail this thought experiment in no way qualifies one to claim its validity. It's hiding in yet anot",
-  "why": "Excellent philosophical pushback on Geoffrey Hinton's thought experiment regarding AI consciousness."
+  "text": "The two curves that I think about every time I see arguments about matching intelligence to a job by building narrow solutions around the ch",
+  "why": "Ethan Mollick's sharp analysis on why optimizing for today's AI costs is a trap as intelligence gets exponentially cheaper."
  },
  {
   "rank": 7,
   "kept": true,
-  "score": 8,
-  "topic": "econ-progress",
-  "author": "KonstantinPilz",
-  "via": "Noahpinion",
-  "text": "For the past 8 months I’ve modeled every way China can access AI chips. I found: Export controls have worked Export controls have serious ga",
-  "why": "Substantive analysis with real numbers on the AI compute gap and the efficacy of export controls on China."
+  "score": 9,
+  "topic": "parenting-education",
+  "author": "JonHaidt",
+  "via": null,
+  "text": "We reviewed the 7 available natural experiments on phone-free school policies in this working paper: papers.ssrn.com/sol3/papers.cf… Many fo",
+  "why": "Comprehensive review of natural experiments proving the efficacy of phone-free school policies."
  },
  {
   "rank": 8,
-  "kept": false,
+  "kept": true,
   "score": 8,
-  "topic": "ai-essays",
-  "author": "johnloeber",
-  "via": "Noahpinion",
-  "text": "I've been thinking about this theme a lot over the past year-or-so. It's opaque and unwieldy but it connects lots of contemporary stories, f",
-  "why": "Deep essayistic thought connecting moral confusion, technological development, and AI alignment."
+  "topic": "ai-engineering",
+  "author": "vaibcode",
+  "via": null,
+  "text": "Every day I scroll X, I see a new language holy war being started. Some people fight for C++, others for Rust, a few for Go. Some are langua",
+  "why": "Excellent technical analysis on how programming language design impacts the autonomy of coding agents."
  },
  {
   "rank": 9,
   "kept": true,
   "score": 8,
   "topic": "ai-engineering",
-  "author": "mitsuhiko",
+  "author": "Vtrivedy10",
   "via": null,
-  "text": "Pangram is interesting because you can feel personally like you did nothing wrong, but it will give you bad scores. I wrote about this a whi",
-  "why": "Substantive skepticism and methodological rigor applied to AI slop detectors."
+  "text": "tldr: 1. bring explainability into the agent/harness layer, ie: agents are responsible for doing tasks AND explaining work to humans WHILE t",
+  "why": "Deep architectural thoughts on building explainability directly into the execution path of AI agents."
  },
  {
   "rank": 10,
   "kept": true,
   "score": 8,
   "topic": "ai-engineering",
-  "author": "GergelyOrosz",
-  "via": "sh_reya",
-  "text": "Replying to @HamelHusain @HamelHusain Yes, the opposite indeed for the rare guest posts! And you remember the extra work it involves For tho",
-  "why": "Link to Hamel Husain's standout deep dive on evals. High signal for methodological rigor."
+  "author": "HamelHusain",
+  "via": null,
+  "text": "Many benchmarks are slop-coded.  For software, slop coding might be ok b/c you can produce a useful artifact I’m less sure about benchmarks.",
+  "why": "Hamel Husain calling out the poor methodological rigor in popular AI benchmarks."
  },
  {
   "rank": 11,
-  "kept": true,
+  "kept": false,
   "score": 8,
-  "topic": "frontier-ai",
-  "author": "xingyudang",
-  "via": "_jasonwei",
-  "text": "Mercor's is sooo accurate. Posted Dec 4, 2026 at 8:32PM",
-  "why": "Deep technical look at Anthropic's pretraining loss trend and pacing the frontier."
+  "topic": "ai-engineering",
+  "author": "recursivedragon",
+  "via": "HamelHusain",
+  "text": "This is a very cool benchmark, but there are a few (big?) issues @echinaceous @quadrillionlabs ! 1/5. Did no one (or at least someone's clau",
+  "why": "Detailed takedown of specific methodological flaws and safety-alignment errors in a new AI benchmark."
  },
  {
   "rank": 12,
   "kept": false,
   "score": 8,
-  "topic": "frontier-ai",
-  "author": "TheZvi",
+  "topic": "ai-engineering",
+  "author": "Vtrivedy10",
   "via": null,
-  "text": "For a while there were rumors that AI companies are sitting on discoveries that could compromise encryption in various ways. Then it turned ",
-  "why": "Excellent synthesis and timeline of the recent AI cryptography bombshells by TheZvi."
+  "text": "amazing energy rn around systems that help humans understand agent work at scale :) - some thoughts, designs, & predictions Prediction: more",
+  "why": "Deep architectural thoughts on building explainability directly into the execution path of AI agents."
  },
  {
   "rank": 13,
   "kept": false,
-  "score": 7,
-  "topic": "ai-essays",
-  "author": "albrgr",
-  "via": "ajeya_cotra",
-  "text": "I had been wondering about just how big a deal the recent AI-driven math progress was, and my colleague Damon Binder scraped the data to ans",
-  "why": "Fascinating data on the acceleration of AI-driven math progress, shared by Ajeya Cotra."
+  "score": 8,
+  "topic": "ai-engineering",
+  "author": "sh_reya",
+  "via": null,
+  "text": "Agreed — current generation of models do not seem to have any awareness of data movement costs and managing data over many sessions. I am cu",
+  "why": "Insightful discussion on how current LLMs fail at tasks requiring awareness of data movement costs and state over time."
  },
  {
   "rank": 14,
   "kept": false,
-  "score": 7,
+  "score": 8,
   "topic": "econ-progress",
-  "author": "MargRev",
+  "author": "KonstantinPilz",
   "via": "Noahpinion",
-  "text": "To what extent can AI replace economists? marginalrevolution.com/marginalrevolu… Posted Dec 6, 2026 at 7:22AM",
-  "why": "Interesting intersection of AI and economics from Marginal Revolution."
+  "text": "Export controls work, but only if they keep pace. China is attempting to massively ramp up its AI chip production by importing DUVi machines",
+  "why": "Detailed, data-backed modeling on how US export controls impact China's AI compute capacity."
  },
  {
   "rank": 15,
   "kept": false,
-  "score": 7,
+  "score": 8,
   "topic": "parenting-education",
-  "author": "The74",
-  "via": "C_Hendrick",
-  "text": "Emily Hanford is not advocating for state-mandated Direct Instruction in 'Sold a Story 2' but she is pressing on why educators are so averse",
-  "why": "Strong piece on learning science and the resistance to proven teaching methods like Direct Instruction."
+  "author": "JonHaidt",
+  "via": null,
+  "text": "Phone-free school policies are working. An updated study of Florida schools finds benefits on test scores, school environment, absenteeism, ",
+  "why": "Jonathan Haidt sharing hard data on the multi-faceted benefits of phone-free school policies."
  },
  {
   "rank": 16,
   "kept": false,
-  "score": 7,
-  "topic": "rationality",
-  "author": "emollick",
-  "via": null,
-  "text": "Anyhow, time to reread Lakatos. plato.stanford.edu/entries/lakato… Posted Dec 6, 2026 at 7:20AM",
-  "why": "Mollick sharing deep philosophy of science (Lakatos) in the context of AI progress."
+  "score": 8,
+  "topic": "ai-essays",
+  "author": "albertwenger",
+  "via": "erikphoel",
+  "text": "Just finished reading The Rights Monster by @erikphoel and @AnthonyNAguirre . Highly recommended reading! It is an extensive argument agains",
+  "why": "Recommendation for a deep philosophical and legal argument against granting personhood to AI systems."
  },
  {
   "rank": 17,
   "kept": false,
-  "score": 7,
-  "topic": "contemplative",
-  "author": "themarginalian",
+  "score": 8,
+  "topic": "builders-craft",
+  "author": "asmartbear",
   "via": null,
-  "text": "How to be kinder – two millennia years of wisdom, from Marcus Aurelius to Einstein themarginalian.org/2026/12/04/kin… Posted Dec 6, 2026 at ",
-  "why": "Timeless contemplative wisdom on kindness from Marcus Aurelius to Einstein."
+  "text": "Just published a new article! 👇🏾 Business are rarely sold. If you build yours with the intent sell, but nobody buys, what are you left runni",
+  "why": "Jason Cohen (asmartbear) on the realities of building a business when an exit isn't guaranteed."
  },
  {
   "rank": 18,
   "kept": false,
-  "score": 7,
-  "topic": "contemplative",
-  "author": "themarginalian",
-  "via": null,
-  "text": "\"No one you love is ever dead.\" Hemingway on loss and the meaning of life themarginalian.org/2024/05/21/hem… Posted Dec 6, 2026 at 1:30AM",
-  "why": "Beautiful contemplative piece on Hemingway, loss, and the meaning of life."
+  "score": 8,
+  "topic": "econ-progress",
+  "author": "albrgr",
+  "via": "DKokotajlo",
+  "text": "I had been wondering about just how big a deal the recent AI-driven math progress was, and my colleague Damon Binder scraped the data to ans",
+  "why": "Data-driven analysis quantifying the massive acceleration in mathematical progress driven by AI."
  },
  {
   "rank": 19,
   "kept": false,
-  "score": 7,
-  "topic": "parenting-education",
-  "author": "michaelkruse",
-  "via": "jean_twenge",
-  "text": "“Gen Z and Gen Alpha have never known the world of uncertainty previous generations lived with when they might have to just guess, or just s",
-  "why": "Insightful look into the psychology and anxiety of Gen Z and Gen Alpha."
+  "score": 8,
+  "topic": "builders-craft",
+  "author": "jonasasihlen",
+  "via": "danshipper",
+  "text": "This @every episode with @danshipper and @jasonfried is a great sanity pill if you felt you’ve become affected by the sAaSpOCAlypSe - narrat",
+  "why": "Excellent anti-hype synthesis from Dan Shipper and Jason Fried on why AI won't kill SaaS, just change the tools."
  },
  {
   "rank": 20,
   "kept": false,
   "score": 7,
-  "topic": "ai-engineering",
-  "author": "simonw",
-  "via": null,
-  "text": "Today's Datasette Advent calendar entry covers Datasette Agent! This AI assistant plugin for Datasette lets you analyze and your data in SQL",
-  "why": "Simon Willison showcasing an AI assistant plugin for SQLite. Great applied AI engineering."
+  "topic": "contemplative",
+  "author": "tomowenmorgan",
+  "via": "packyM",
+  "text": "“This is Levin’s most radical conjecture: that Platonic space contains not only somethings, but someones.” We may be surrounded by intellige",
+  "why": "Fascinating philosophical exploration of Michael Levin's work on bioelectricity and consciousness in matter."
  },
  {
   "rank": 21,
   "kept": false,
   "score": 7,
-  "topic": "contemplative",
-  "author": "themarginalian",
-  "via": null,
-  "text": "Joan Didion, who would have been 92 today, on learning not to mistake self-righteousness for morality – such an exquisite spell against one ",
-  "why": "Joan Didion on morality and self-righteousness; strong contemplative essay."
+  "topic": "ai-essays",
+  "author": "VitalikButerin",
+  "via": "Noahpinion",
+  "text": "Part of why I believe that cryptography will survive, and the \"AI cryptography apocalypse\" will not look like smarter and smarter AIs that k",
+  "why": "Vitalik offers a grounded, anti-hype perspective on why AI won't break cryptography forever."
  },
  {
   "rank": 22,
   "kept": false,
   "score": 7,
-  "topic": "ai-engineering",
-  "author": "WenhaoLi29",
-  "via": "GregKamradt",
-  "text": "Huge thanks to @arcprize for the recognition! Super honored to be part of this work with @DavidCourtis and @ScottSanner . (Also: I'm a PhD s",
-  "why": "Fascinating paper on an agent that builds a Python model of a game and revises rules (ARC Prize)."
+  "topic": "contemplative",
+  "author": "themarginalian",
+  "via": null,
+  "text": "The Dark Wood of the Golden Birds – Goodnight Moon author Margaret Wise Brown's lost masterpiece about mortality and the meaning of life, wr",
+  "why": "A beautiful exploration of mortality and meaning from the author of Goodnight Moon."
  },
  {
   "rank": 23,
   "kept": false,
   "score": 7,
-  "topic": "ai-engineering",
-  "author": "vaibcode",
+  "topic": "tools-for-thought",
+  "author": "emollick",
   "via": null,
-  "text": "one systems integration test is another's unit test 🤙 Posted Dec 5, 2026 at 9:59PM",
-  "why": "Strong applied AI engineering take on testing philosophy for AI agents (e2e vs unit tests)."
+  "text": "Vannevar Bush, 1945: \"It is a far cry from the abacus to the modern keyboard accounting machine. It will be an equal step to the arithmetica",
+  "why": "Ethan Mollick surfacing a prescient 1945 Vannevar Bush quote about machines handling advanced mathematics."
  },
  {
   "rank": 24,
   "kept": false,
   "score": 7,
-  "topic": "builders-craft",
-  "author": "vaibcode",
+  "topic": "contemplative",
+  "author": "themarginalian",
   "via": null,
-  "text": "the legend has spoken Posted Dec 5, 2026 at 9:54PM",
-  "why": "The 'Slop Manifesto' is a great anti-hype counterweight focusing on builder craft and understanding."
+  "text": "Nobel-winning biochemist Gerty Cori on the single most important element of a meaningful life mailchi.mp/themarginalian… Posted Dec 7, 2026 ",
+  "why": "A contemplative look at meaning and purpose from a Nobel-winning biochemist."
  },
  {
   "rank": 25,
   "kept": false,
   "score": 7,
   "topic": "ai-engineering",
-  "author": "vaibcode",
-  "via": null,
-  "text": "agents sould kill \"low value\" tests BEFORE they merge what we need is a way to measure the \"quality\" of tests. testquality is coming soon! b",
-  "why": "Interesting applied AI engineering piece on teaching agents to write maintainable code."
+  "author": "iammattduff",
+  "via": "krishnanrohit",
+  "text": "Excellent research, in which I see many product-shaped holes. The research results and suggestions around multi-agent architecture are ultim",
+  "why": "Grounded perspective framing multi-agent AI architectures as fundamentally a software engineering challenge."
  },
  {
   "rank": 26,
   "kept": false,
   "score": 7,
-  "topic": "ai-essays",
-  "author": "riemannzeta",
-  "via": "erikphoel",
-  "text": "@erikphoel @AnthonyNAguirre thank you for therightsmonster.org I agree with much. One point of gentle pushback on \"qualiaphobic\" AI: if expe",
-  "why": "Fascinating philosophical pushback on 'qualiaphobic' AI and guaranteeing non-conscious AI."
+  "topic": "ai-engineering",
+  "author": "omarsar0",
+  "via": "HamelHusain",
+  "text": "Learn to build your own evals, folks. Recommended read. Besides building frontier intelligence itself and building with it, everyone needs t",
+  "why": "Strong argument for treating evals as a core competitive advantage and engineering discipline."
  },
  {
   "rank": 27,
   "kept": false,
   "score": 7,
-  "topic": "econ-progress",
-  "author": "jxnlco",
+  "topic": "frontier-ai",
+  "author": "krishnanrohit",
   "via": null,
-  "text": "Wood trees stores the sunlight and hands it back as Heat too Posted Dec 5, 2026 at 6:49PM",
-  "why": "Incredible science/progress update on a molecule that stores sunlight as heat for over a year."
+  "text": "If cryptography is indeed matter of compute away from being broken then I'm not sure why stopping it would be useful compared to getting the",
+  "why": "Analysis of the geopolitical and security implications of AI potentially breaking cryptography."
  },
  {
   "rank": 28,
   "kept": false,
   "score": 7,
-  "topic": "contemplative",
-  "author": "themarginalian",
+  "topic": "builders-craft",
+  "author": "dexhorthy",
   "via": null,
-  "text": "The continuous creative act of holding on while letting go – 10 cultural icons on the art of growing older themarginalian.org/2025/12/29/gro",
-  "why": "Beautiful contemplative curation on the art of growing older."
+  "text": "more than anything else I think I get annoyed by people who, with the opportunity to say something like “Some smart people who came before m",
+  "why": "Substantive skepticism of AI vendors reinventing established software engineering concepts."
  },
  {
   "rank": 29,
   "kept": false,
   "score": 7,
-  "topic": "ai-essays",
-  "author": "RandanMarie",
-  "via": "erikphoel",
-  "text": "“There is one good answer to this dilemma: don’t build them.” Keep AI as a tool, not something that could ever deserve the consideration of ",
-  "why": "Strong philosophical argument on AI personhood and the moral high ground of building tools, not beings."
+  "topic": "frontier-ai",
+  "author": "YiChiaChentw",
+  "via": "GregKamradt",
+  "text": "I won the ARC-AGI-2 Grand Prize and placed 2nd in ARC-AGI-3! 🐰 Huge thanks to Prof. Kawahara ( @daisukekawahar1 ), the @nlp_waseda lab, Prof",
+  "why": "Announcement and repository link from the winner of the ARC-AGI-2 Grand Prize."
  },
  {
   "rank": 30,
   "kept": false,
   "score": 7,
-  "topic": "econ-progress",
-  "author": "dangaron",
-  "via": "_brianpotter",
-  "text": "brilliant essay from former sierra club president (!!) @adamwerbach who now believes the environmentalist lobby has become irrelevant and is",
-  "why": "Fascinating essay on the environmentalist lobby fighting clean energy; great progress/abundance piece."
+  "topic": "ai-engineering",
+  "author": "AgenP_",
+  "via": "swyx",
+  "text": "@swyx 's new essay, \"The Case for AI Systems Engineering\" is a **banger: lspace.beehiiv.com/p/aisys Tm9o Funnily enough, I was going to subm",
+  "why": "Connects Swyx's AI systems engineering essay to the Theory of Constraints and manufacturing history."
  },
  {
   "rank": 31,
   "kept": false,
   "score": 7,
-  "topic": "parenting-education",
-  "author": "ganz",
-  "via": "C_Hendrick",
-  "text": "Here's a visualization of how much my kid reads, by book. The prompt is in the replies. 🧵 Reading millions of good words a year builds liter",
-  "why": "Great intersection of parenting, education, and data visualization for reading habits."
+  "topic": "contemplative",
+  "author": "themarginalian",
+  "via": null,
+  "text": "The Dictionary of Obscure Sorrows — an imaginative lexicon of words for things we feel but cannot name — is one of the 3 books I most often ",
+  "why": "A beautiful recommendation for a lexicon of complex, unnamed human emotions."
  },
  {
   "rank": 32,
   "kept": false,
   "score": 7,
-  "topic": "ai-engineering",
-  "author": "Vtrivedy10",
+  "topic": "tools-for-thought",
+  "author": "simonw",
   "via": null,
-  "text": "Brendan rocks!  highly recommend following his December Advent of Evals challenge, these are so fun & creative ask your agent to write down ",
-  "why": "Creative 'Advent of Evals' challenge for AI agents. Good applied engineering."
+  "text": "Here's my video demo of Datasette Apps - think Claude Artifacts for Datasette, it lets you build HTML-JS apps inside Datasette that can run ",
+  "why": "Simon Willison demonstrating a new way to build HTML-JS apps inside Datasette using AI."
  },
  {
   "rank": 33,
   "kept": false,
   "score": 7,
   "topic": "tools-for-thought",
-  "author": "every",
+  "author": "simonw",
   "via": null,
-  "text": "5 setups for getting AI to write like you, from @lauraentis . Featuring @jerhadf , @nateliason , @danshipper , Arielle Shipper, and @ajambro",
-  "why": "Great tools-for-thought piece featuring Dan Shipper on getting AI to write like you."
+  "text": "@ImmuneFOMO Here's the Datasette Agent video x.com/simonw/status/… Posted Dec 6, 2026 at 10:18PM",
+  "why": "Simon Willison showcasing an AI assistant plugin for analyzing SQLite data."
  },
  {
   "rank": 34,
   "kept": false,
   "score": 7,
-  "topic": "ai-engineering",
-  "author": "alex_paul_kelly",
-  "via": "sh_reya",
-  "text": "This is gold, thanks again @sh_reya . It paints where we (or your org) are and the potential future for ai agents (or agi) and the next step",
-  "why": "Deep dive into the future of analytics and AI agents."
+  "topic": "contemplative",
+  "author": "themarginalian",
+  "via": null,
+  "text": "Consciousness calling – how the telephone changed the modern mind and rewired the nervous system of the social organism themarginalian.org/2",
+  "why": "A fascinating historical look at how the telephone rewired human consciousness and society."
  },
  {
   "rank": 35,
   "kept": false,
   "score": 7,
-  "topic": "contemplative",
-  "author": "themarginalian",
-  "via": null,
-  "text": "Brian Eno's remedy for burnout and despair themarginalian.org/2026/04/09/bri… Posted Dec 5, 2026 at 1:58PM",
-  "why": "Brian Eno's remedy for burnout; excellent intentional living piece."
+  "topic": "ai-engineering",
+  "author": "antoniosarosi",
+  "via": "vaibcode",
+  "text": "Hyperobservability is observability that is always on, by default, for everything. Sub 10 nanosecond overhead per function call 👀 Posted Dec",
+  "why": "Highlights the need for sub-10ns hyperobservability databases for native AI agent tracing."
  },
  {
   "rank": 36,
   "kept": false,
   "score": 7,
-  "topic": "parenting-education",
-  "author": "daisychristo",
-  "via": "C_Hendrick",
-  "text": "On Monday I tweeted this, showing that Conservative curriculum reforms have not caused unemployment, unhappiness or absenteeism. On Weds the",
-  "why": "Strong data-driven defense of education reforms and learning science outcomes."
+  "topic": "contemplative",
+  "author": "themarginalian",
+  "via": null,
+  "text": "A Stoic's key to peace of mind – Seneca's antidote to anxiety, effective 2,000 years later themarginalian.org/2017/08/27/sen… Posted Dec 6, ",
+  "why": "Timeless Stoic wisdom from Seneca on managing anxiety and finding peace of mind."
  },
  {
   "rank": 37,
   "kept": false,
   "score": 7,
-  "topic": "contemplative",
-  "author": "themarginalian",
+  "topic": "ai-essays",
+  "author": "GaryMarcus",
   "via": null,
-  "text": "Aristotle on friendship themarginalian.org/2013/09/19/ari… Posted Dec 5, 2026 at 12:42PM",
-  "why": "Timeless philosophical wisdom from Aristotle on friendship."
+  "text": "the cheat in Hinton’s arguments starts with the assumption of that the quasi neurons in neural networks (more honestly called nodes) are int",
+  "why": "A philosophical rebuttal to Geoffrey Hinton's claims about LLM consciousness and biological neurons."
  },
  {
   "rank": 38,
   "kept": false,
-  "score": 6,
-  "topic": "frontier-ai",
-  "author": "TheZvi",
-  "via": null,
-  "text": "I have stopped finding this confusing. Most 'experts' in everything assume at all times that AI advances are static. They might (mind you I ",
-  "why": "Good observation on how experts mistakenly assume AI capabilities are static rather than accelerating."
+  "score": 7,
+  "topic": "ai-engineering",
+  "author": "BrendanFoody",
+  "via": "_jasonwei",
+  "text": "“Competitive advantage will come from the intelligence each organization builds around those models: the evals” Posted Dec 6, 2026 at 5:26PM",
+  "why": "Reinforces that organizational competitive advantage in AI will stem from rigorous evaluation systems."
  },
  {
   "rank": 39,
   "kept": false,
-  "score": 6,
+  "score": 7,
   "topic": "contemplative",
   "author": "themarginalian",
   "via": null,
-  "text": "Joan Didion would have been 92 today. In the final years of her life, her family shared with me her handwritten list of all-time favorite bo",
-  "why": "A nice look into the reading habits and favorite books of Joan Didion."
+  "text": "Rilke on the relationship between love, sex, solitude, and creativity – superb read: themarginalian.org/2021/06/29/ril… Posted Dec 6, 2026 a",
+  "why": "Rilke's profound reflections on the intersections of solitude, creativity, and love."
  },
  {
   "rank": 40,
   "kept": false,
-  "score": 6,
+  "score": 7,
   "topic": "builders-craft",
-  "author": "dexhorthy",
+  "author": "HamelHusain",
   "via": null,
-  "text": "more fun clips from my @aiDotEngineer talk on software factories and slopmanifesto.com - the \"no slop values\": Understanding over speed Our ",
-  "why": "More on the Slop Manifesto; good builder craft but slightly repetitive."
+  "text": "I get 10 DMs a day also like this. 100% of them are naked asks to (1) promo a product or (2) spend lots of my personal time reviewing someth",
+  "why": "Excellent, grounded advice on building genuine professional relationships instead of transactional networking."
  },
  {
   "rank": 41,
   "kept": false,
-  "score": 6,
-  "topic": "econ-progress",
-  "author": "Noahpinion",
-  "via": null,
-  "text": "Export controls work. Posted Dec 5, 2026 at 8:07PM",
-  "why": "Good data point on the efficacy of export controls on China's compute share."
+  "score": 7,
+  "topic": "builders-craft",
+  "author": "MichelleBakels",
+  "via": "dexhorthy",
+  "text": "I feel this. There’s a popular marketing strategy that’s basically “get an exec on a microphone”. The idea is you get a spot on a stage/podc",
+  "why": "Good critique of forced, pay-to-play executive podcast appearances that alienate technical audiences."
  },
  {
   "rank": 42,
   "kept": false,
-  "score": 6,
-  "topic": "econ-progress",
-  "author": "Noahpinion",
+  "score": 7,
+  "topic": "builders-craft",
+  "author": "themarginalian",
   "via": null,
-  "text": "Why is Canada so unproductive? Posted Dec 5, 2026 at 6:34PM",
-  "why": "Stark numbers on the growing productivity gap between the US and Canada."
+  "text": "Zadie Smith's 10 rules of writing themarginalian.org/2012/09/19/zad… Posted Dec 6, 2026 at 5:29PM",
+  "why": "Zadie Smith's timeless rules for the craft of writing."
  },
  {
   "rank": 43,
   "kept": false,
-  "score": 6,
-  "topic": "contemplative",
-  "author": "themarginalian",
+  "score": 7,
+  "topic": "ai-engineering",
+  "author": "vaibcode",
   "via": null,
-  "text": "\"Character — the willingness to accept responsibility for one’s own life — is the source from which self-respect springs.\" On Joan Didion's ",
-  "why": "Joan Didion's classic essay on self-respect."
+  "text": "existing tracing analytics will not scale for agents. we need hyperobservability and databases built to handle it. what does a native agent ",
+  "why": "Deep dive into why traditional trace analytics fail for AI agents and the need for hyperobservability."
  },
  {
   "rank": 44,
   "kept": false,
-  "score": 6,
-  "topic": "builders-craft",
-  "author": "adamludwin",
-  "via": "bentossell",
-  "text": "i mashed up turbulence data and a flight tracker so you can enter your flight number or tail number and see when and how much turbulence you",
-  "why": "Cool builder project mashing up turbulence data and flight trackers."
+  "score": 7,
+  "topic": "frontier-ai",
+  "author": "TheZvi",
+  "via": null,
+  "text": "Jensen Huang was never going to have a good time testifying before Congress. It was always going to in part be a big tech humiliation ritual",
+  "why": "A comprehensive, substantive breakdown of the geopolitical and business fallout from the Nvidia CEO scandal."
  },
  {
   "rank": 45,
   "kept": false,
-  "score": 5,
-  "topic": "builders-craft",
-  "author": "adamfaze",
-  "via": "anuatluru",
-  "text": "Lots of complaints lately about there being nothing to watch on YouTube. There is incredible work on YouTube. The issue is, as a result of A",
-  "why": "Interesting thoughts on the need for a curation layer in the age of AI slop, but ultimately a pitch."
+  "score": 7,
+  "topic": "ai-engineering",
+  "author": "lmwnshn",
+  "via": "sh_reya",
+  "text": "All this traces discourse is making me want to write up our take early. We've been quietly cooking for a few months on trace algebra primiti",
+  "why": "Interesting teaser on rethinking relational algebra for AI agent traces."
  },
  {
   "rank": 46,
   "kept": false,
-  "score": 5,
-  "topic": "frontier-ai",
-  "author": "simonsarris",
+  "score": 7,
+  "topic": "contemplative",
+  "author": "themarginalian",
   "via": null,
-  "text": "when I wrote \"some usage statistics they so desperately need\" in early Nov I was thinking of this. I wonder how different things will be now",
-  "why": "Brief meta-commentary on Google vs Anthropic model releases."
+  "text": "How to help someone change – the samurai guide to giving feedback themarginalian.org/2026/07/13/tsu… Posted Dec 6, 2026 at 4:04PM",
+  "why": "A fascinating historical and contemplative look at giving constructive feedback based on samurai philosophy."
  },
  {
   "rank": 47,
   "kept": false,
-  "score": 5,
-  "topic": "econ-progress",
-  "author": "jeremys",
-  "via": "Noahpinion",
-  "text": "San Diego Mayor Todd Gloria cut permitting times, upzoned neighborhoods and streamlined approvals. Housing permits surged 82% in a single ye",
-  "why": "Local housing politics and permitting times."
+  "score": 7,
+  "topic": "tools-for-thought",
+  "author": "jerhadf",
+  "via": "danshipper",
+  "text": "we have a long way to go in making models great writers/communicators, so in the meantime tricks like these can help. in the long run, I exp",
+  "why": "Practical workflows for using AI as a writing tool, featuring Dan Shipper."
  },
  {
   "rank": 48,
   "kept": false,
-  "score": 5,
-  "topic": "builders-craft",
-  "author": "vaibcode",
-  "via": null,
-  "text": "this is founder mode Posted Dec 5, 2026 at 9:58PM",
-  "why": "Builder/operator wisdom, but leans a bit too close to hustle-culture templates."
+  "score": 7,
+  "topic": "parenting-education",
+  "author": "DanaPalubiak",
+  "via": "erikphoel",
+  "text": "This report deserves considerably more attention. What’s particularly interesting is the contrast between this nine-member review team’s fin",
+  "why": "A critical look at an innovative AI-driven school model (Alpha School) versus public school standards."
  },
  {
   "rank": 49,
   "kept": false,
-  "score": 5,
-  "topic": "tools-for-thought",
-  "author": "packyM",
+  "score": 7,
+  "topic": "contemplative",
+  "author": "themarginalian",
   "via": null,
-  "text": "a little morning work in the jungle Posted Dec 5, 2026 at 1:25PM",
-  "why": "Fun tools-for-thought experiment, but a bit light on substance."
+  "text": "How to hold the darkness – notes on living through uncertainty themarginalian.org/2026/01/13/fra… Posted Dec 6, 2026 at 1:58PM",
+  "why": "A beautiful contemplative essay on navigating uncertainty and difficult times."
  },
  {
   "rank": 50,
   "kept": false,
-  "score": 5,
-  "topic": "tools-for-thought",
-  "author": "sariazout",
+  "score": 7,
+  "topic": "frontier-ai",
+  "author": "natolambert",
   "via": null,
-  "text": "sublimeinternet.substack.com/p/the-art-of-a… Posted Dec 5, 2026 at 1:20PM",
-  "why": "Link to an essay on asking questions, but lacks framing."
+  "text": "Releasing recovered base models could be very influential to research communities. I didn’t know this was possible. Posted Dec 6, 2026 at 1:",
+  "why": "Fascinating technical development on recovering base models from fine-tuned datasets."
  },
  {
   "rank": 51,
   "kept": false,
-  "score": 4,
-  "topic": "frontier-ai",
-  "author": "_NathanCalvin",
-  "via": "Noahpinion",
-  "text": "Imagining an OpenAI + Anthropic joint press release in 2027 on new AI bio capabilities: \"Don't panic, the vulnerabilities our AI's found are",
-  "why": "Just a quip about AI bio capabilities and the recent cryptography announcements."
+  "score": 7,
+  "topic": "ai-essays",
+  "author": "miburoak",
+  "via": "erikphoel",
+  "text": "“Human civilization rests on personhood. In an extensive investigation drawing upon neuroscience, philosophy, and law, we show how granting ",
+  "why": "Deep philosophical and legal argument against granting personhood to AI systems."
  },
  {
   "rank": 52,
   "kept": false,
-  "score": 4,
-  "topic": "frontier-ai",
-  "author": "Gabe_cc",
-  "via": "Noahpinion",
-  "text": "There is no \"Move to post-quantum cryptography\" for breaking biology. There is no expert consensus for what to do once OpenAI & Anthropic di",
-  "why": "Brief commentary on the lack of consensus for AI bio-weapons."
+  "score": 7,
+  "topic": "contemplative",
+  "author": "themarginalian",
+  "via": null,
+  "text": "The  Unspeakable World – Alan Watts on how to touch the pulse of life themarginalian.org/2026/09/10/ala… Posted Dec 6, 2026 at 12:42PM",
+  "why": "Alan Watts' profound contemplative philosophy on touching the pulse of life."
  },
  {
   "rank": 53,
   "kept": false,
-  "score": 4,
-  "topic": "contemplative",
-  "author": "themarginalian",
+  "score": 6,
+  "topic": "ai-essays",
+  "author": "Noahpinion",
   "via": null,
-  "text": "Come to the #MuseumOfDelight next weekend! Handmade clay, wood, stone, and sound creations (with lots of lichen!), none for sale, but ten fo",
-  "why": "Local event/raffle announcement, lacks deep substance."
+  "text": "Sounds like what I wrote four years ago! noahpinion.blog/p/the-third-ma… Posted Dec 7, 2026 at 6:33AM",
+  "why": "Connects recent AI math breakthroughs to broader singularity concepts via Noahpinion's essay."
  },
  {
   "rank": 54,
   "kept": false,
-  "score": 4,
-  "topic": "builders-craft",
-  "author": "dexhorthy",
+  "score": 6,
+  "topic": "contemplative",
+  "author": "themarginalian",
   "via": null,
-  "text": "full talk: youtube.com/watch?v=-NFMsM… Posted Dec 5, 2026 at 9:30PM",
-  "why": "Video link without much context."
+  "text": "How love (finally) comes to you themarginalian.org/2026/08/14/how… Posted Dec 7, 2026 at 3:38AM",
+  "why": "A thoughtful contemplative piece on love and intentional living."
  },
  {
   "rank": 55,
   "kept": false,
-  "score": 4,
+  "score": 6,
   "topic": "econ-progress",
-  "author": "bilalmahmood",
+  "author": "KyriosStephen",
   "via": "Noahpinion",
-  "text": "The BUILD Act, by the numbers: 📈 $100 million in positive GDP growth over 20 years 🏡 2,170 new units of housing in residential areas 🏗️ Tens",
-  "why": "Local politics and housing development numbers."
+  "text": "I’m probably going to get a lot of unwanted drama over this, but it needs to be said: there’s a creepy trend of US news outlets downplaying ",
+  "why": "Commentary on the media narrative surrounding US reindustrialization and manufacturing progress."
  },
  {
   "rank": 56,
   "kept": false,
-  "score": 4,
-  "topic": "ai-engineering",
-  "author": "simonw",
+  "score": 6,
+  "topic": "frontier-ai",
+  "author": "natolambert",
   "via": null,
-  "text": "The Datasette advent calendar is now live on the datasette.io homepage - four videos so far, will post another one later today Posted Dec 5,",
-  "why": "Announcement for Datasette advent calendar."
+  "text": "Pretty surreal to read this from a founder of open source. Whether or not it’s directly true, it’s worth knowing that powerful entities have",
+  "why": "Eric S. Raymond's provocative theory that the Nvidia CEO scandal is a hit job by closed-AI labs."
  },
  {
   "rank": 57,
   "kept": false,
-  "score": 4,
-  "topic": "tools-for-thought",
-  "author": "emollick",
-  "via": null,
-  "text": "Best way to rub in a Krillion victory is to brag about my one-in-krillion answer to the New York Times. nytimes.com/2026/12/05/sty… Posted D",
-  "why": "Personal brag/trivia link."
+  "score": 6,
+  "topic": "ai-engineering",
+  "author": "HanchungLee",
+  "via": "HamelHusain",
+  "text": "learn to eval!! it’s an extremely valuable and difficult skill to learn. Posted Dec 6, 2026 at 9:49PM",
+  "why": "Reinforces the importance of evals, quoting Satya Nadella on the economics of intelligence."
  },
  {
   "rank": 58,
   "kept": false,
-  "score": 4,
-  "topic": "econ-progress",
-  "author": "Noahpinion",
+  "score": 6,
+  "topic": "frontier-ai",
+  "author": "natolambert",
   "via": null,
-  "text": "China's biggest soft-power cultural export just got mostly cut off by the Chinese government. This is why \"Chinamaxxing\" is fake. No one act",
-  "why": "Geopolitics and culture war commentary on China."
+  "text": "\"They have NOT cracked encryption but believe they now plausibly COULD if they threw enough compute at it.\" these quotes are so cooked. Yes ",
+  "why": "Skeptical commentary on claims that AI could crack encryption with enough compute."
  },
  {
   "rank": 59,
   "kept": false,
-  "score": 4,
+  "score": 6,
   "topic": "tools-for-thought",
-  "author": "fortelabs",
-  "via": null,
-  "text": "How he picks the 10 that changed him most, from our conversation on reviewing your reading: youtu.be/nHxAIerEGGA Posted Dec 5, 2026 at 5:23P",
-  "why": "Video link without much context."
+  "author": "kplikethebird",
+  "via": "danshipper",
+  "text": "I wrote about the Bible (of course), AI (also of course), and the particular pleasure of assigning yourself homework well into your 30s. kat",
+  "why": "A personal essay on self-directed learning, AI, and studying the Bible in adulthood."
  },
  {
   "rank": 60,
   "kept": false,
-  "score": 3,
-  "topic": "contemplative",
-  "author": "abc7newsbayarea",
-  "via": "Noahpinion",
-  "text": "A giant LED robot, chocolate coins falling from the sky and a flying menorah may not be part of the traditional Hanukkah story, but they're ",
-  "why": "Local news fluff piece."
+  "score": 6,
+  "topic": "econ-progress",
+  "author": "Noahpinion",
+  "via": null,
+  "text": "Bitcoin started out as a combination of a silly economic story and real hope for a cool technological future. It ended as upward redistribut",
+  "why": "Noahpinion's post-mortem on Bitcoin as an upward redistribution of wealth."
  },
  {
   "rank": 61,
   "kept": false,
-  "score": 3,
-  "topic": "tools-for-thought",
-  "author": "XYPsyche",
-  "via": "danshipper",
-  "text": "I'm at level 8 of 10 in working with AI: Orchestrator. Getting there! Find your level on @every - every.to/levels/rohit.m… Posted Dec 5, 202",
-  "why": "Engagement bait / audience growth content."
+  "score": 6,
+  "topic": "contemplative",
+  "author": "simonsarris",
+  "via": null,
+  "text": "There are times in life where you can burn a lot of social graces and throw yourselves into the gears of a terrible machine, in the hopes of",
+  "why": "A poignant reflection on when to break social norms to help someone make a major life decision."
  },
  {
   "rank": 62,
   "kept": false,
-  "score": 3,
-  "topic": "econ-progress",
-  "author": "Noahpinion",
+  "score": 6,
+  "topic": "builders-craft",
+  "author": "can1357",
   "via": null,
-  "text": "Yes. Westerners have a number of completely stupid ignorant Japan takes, which they use to justify their own domestic political bullshit. Th",
-  "why": "Culture war and politics discourse."
+  "text": "life hack: no one will tell you this, but if you do code-signing as a part of CI/CD, instead of paying the CA $1/sig you can pay $49 once to",
+  "why": "A highly practical, cost-saving tip for developers dealing with code-signing in CI/CD."
  },
  {
   "rank": 63,
   "kept": false,
-  "score": 3,
-  "topic": "tools-for-thought",
-  "author": "emollick",
-  "via": null,
-  "text": "If you don’t know it: krillion.io Posted Dec 5, 2026 at 7:27PM",
-  "why": "Bare link to a trivia site."
+  "score": 6,
+  "topic": "builders-craft",
+  "author": "thdxr",
+  "via": "HamelHusain",
+  "text": "the majority of people in tech with marketing in their title focus entirely on things like this they see something genuine that’s happening ",
+  "why": "Critique of transactional tech marketing tactics."
  },
  {
   "rank": 64,
   "kept": false,
-  "score": 3,
-  "topic": "frontier-ai",
-  "author": "OpenAI",
-  "via": "eugeneyan",
-  "text": "**Joint statement from OpenAI and Anthropic on recent advances in cryptography openai.com/index/joint-st… AEkc Posted Dec 5, 2026 at 5:21PM",
-  "why": "Pure announcement link with no added substance."
+  "score": 5,
+  "topic": "econ-progress",
+  "author": "RamiElghandour",
+  "via": "GaryMarcus",
+  "text": "The biggest problem NVIDIA has now is PWC. They’re unlikely to sign off without classifying megaspeed sales as related party transactions wh",
+  "why": "Speculation on Nvidia's accounting issues; relevant to semiconductors but leans towards drama."
  },
  {
   "rank": 65,
   "kept": false,
-  "score": 3,
+  "score": 5,
   "topic": "econ-progress",
-  "author": "Noahpinion",
-  "via": null,
-  "text": "The reason our politics was fucked in the era of social media was that Aaron Regunberg can lie much faster than reasonable people can correc",
-  "why": "Politics and culture war discourse."
+  "author": "aaronAcarr",
+  "via": "Noahpinion",
+  "text": "“Bitcoin was, in short, an upward redistribution of wealth, sometimes to smart and honest people, sometimes to lucky people, but all too oft",
+  "why": "Skeptical retrospective on Bitcoin's economic impact, though lacks deep technical analysis."
  },
  {
   "rank": 66,
   "kept": false,
-  "score": 3,
-  "topic": "econ-progress",
-  "author": "Noahpinion",
-  "via": null,
-  "text": "This country is not going to rule the world, folks Posted Dec 5, 2026 at 6:32PM",
-  "why": "Geopolitics and culture war discourse."
+  "score": 5,
+  "topic": "ai-engineering",
+  "author": "divagr1925",
+  "via": "swyx",
+  "text": "Oh wth I didn't know @swyx and @latentspacepod did an episode on on this. Great watch, @yoheinakajima 's context on the history of the idea ",
+  "why": "Pointer to a Latent Space podcast episode, but lacks standalone insight in the tweet."
  },
  {
   "rank": 67,
   "kept": false,
-  "score": 3,
-  "topic": "frontier-ai",
-  "author": "AnthropicAI",
-  "via": "eugeneyan",
-  "text": "Joint statement from Anthropic and OpenAI on recent advances in cryptography anthropic.com/news/joint-sta… Posted Dec 5, 2026 at 5:21PM",
-  "why": "Pure announcement link."
+  "score": 4,
+  "topic": "econ-progress",
+  "author": "superwuster",
+  "via": "Noahpinion",
+  "text": "I don't know what NYC is waiting for.   Bay Area's rapid transit (yes a much smaller system) installed new gates that reduced crime a report",
+  "why": "Interesting urban progress data point, but too narrow for his core interests."
  },
  {
   "rank": 68,
   "kept": false,
-  "score": 3,
-  "topic": "frontier-ai",
-  "author": "emollick",
-  "via": null,
-  "text": "openai.com/index/joint-st… Posted Dec 5, 2026 at 6:09PM",
-  "why": "Bare announcement link."
+  "score": 4,
+  "topic": "rationality",
+  "author": "deanwball",
+  "via": "WillManidis",
+  "text": "Replying to @robertwiblin zeynep is just saying empty phrases at this point, just invoking argumentative structures from the past without an",
+  "why": "Intellectual drama and dunking on a sociologist's take on cryptography."
  },
  {
   "rank": 69,
   "kept": false,
-  "score": 3,
-  "topic": "econ-progress",
-  "author": "toddntucker",
-  "via": "Noahpinion",
-  "text": "The Lutnick Effect: “We’ve walked through a door that only opens one way, and the Democrats would be naïve not to take advantage of the oppo",
-  "why": "Politics and policy discourse."
+  "score": 4,
+  "topic": "frontier-ai",
+  "author": "GaryMarcus",
+  "via": null,
+  "text": "How much business did Nvidia do with Megaspeed? Congress would like to know, and it could change everything. So far Nvidia has kept that num",
+  "why": "More updates on the Nvidia accounting scandal."
  },
  {
   "rank": 70,
   "kept": false,
-  "score": 3,
-  "topic": "tools-for-thought",
-  "author": "simonsarris",
+  "score": 4,
+  "topic": "ai-essays",
+  "author": "GaryMarcus",
   "via": null,
-  "text": "You can try them out here: cameranocta.com/whats-new Posted Dec 5, 2026 at 3:31PM",
-  "why": "Bare link with no context."
+  "text": "On the term “stochastic parrots” and the changes in models over the last half decade, correcting an error of my own (which was, pointed out ",
+  "why": "Long defense of his past terminology; too focused on personal Twitter drama."
  },
  {
   "rank": 71,
   "kept": false,
-  "score": 3,
-  "topic": "tools-for-thought",
-  "author": "packyM",
+  "score": 4,
+  "topic": "ai-essays",
+  "author": "GaryMarcus",
   "via": null,
-  "text": "notboring.com/work-music Posted Dec 5, 2026 at 1:26PM",
-  "why": "Bare link."
+  "text": "Absurd how all the tech bros allege I am always wrong when every year my yearly predictions deliver. Here’s what I predicted for 2026. (What",
+  "why": "'I told you so' post linking to his own predictions."
  },
  {
   "rank": 72,
   "kept": false,
-  "score": 2,
+  "score": 4,
   "topic": "econ-progress",
-  "author": "ManhattanInst",
+  "author": "ajlamesa",
   "via": "Noahpinion",
-  "text": "The 12 year old who beat a father half to death on the subway skipped the fare. This may seem inconsequential, but if fares were enforced he",
-  "why": "Politics and crime rage-bait; falls into the anti-taste category."
+  "text": "That the overall homicide rate is so low (by U.S. standards) makes the subway problem even more alarming. A government space you need a tick",
+  "why": "Interesting urbanism comparison, but too focused on the NYC crime debate."
  },
  {
   "rank": 73,
   "kept": false,
-  "score": 2,
+  "score": 4,
   "topic": "econ-progress",
-  "author": "Noahpinion",
+  "author": "DKThomp",
   "via": null,
-  "text": "Yes, this tweet is just as dumb as everyone is saying. Of course you can police and jail your way to meaningfully reduce the risk of violenc",
-  "why": "More culture-war dunking on crime and policing."
+  "text": "I would love to read the smartest counterargument to this from a Medicare For All supporter Posted Dec 6, 2026 at 3:02PM",
+  "why": "US healthcare policy debate; interesting but outside his core focus."
  },
  {
   "rank": 74,
   "kept": false,
-  "score": 2,
-  "topic": "econ-progress",
-  "author": "VitalCityNYC",
-  "via": "Noahpinion",
-  "text": "Read all about it. vitalcitynyc.org/nyc-subway-saf… Posted Dec 5, 2026 at 11:33PM",
-  "why": "Crime statistics and politics rage-bait."
+  "score": 3,
+  "topic": "frontier-ai",
+  "author": "GaryMarcus",
+  "via": null,
+  "text": "i have been warning since late 2023 that this day would come the only wonder is that it took so long Posted Dec 7, 2026 at 8:14AM",
+  "why": "Vague 'I told you so' dunking without substantive analysis or numbers."
  },
  {
   "rank": 75,
   "kept": false,
-  "score": 2,
-  "topic": "econ-progress",
-  "author": "octal",
-  "via": "Noahpinion",
-  "text": "Wow -- over $2.7mm raised for Jackie Liang. gofundme.com/f/help-liang-j… Posted Dec 6, 2026 at 12:58AM",
-  "why": "GoFundMe link related to a tragic crime; not aligned with core reading tastes."
+  "score": 3,
+  "topic": "builders-craft",
+  "author": "DaveCristello",
+  "via": "asmartbear",
+  "text": "New Smart Bear Live E17 just dropped! How do you expand from Australia to the US? Same language, but initial marketing has not been effectiv",
+  "why": "Standard podcast promotion without much standalone insight in the tweet."
  },
  {
   "rank": 76,
   "kept": false,
-  "score": 2,
+  "score": 3,
   "topic": "econ-progress",
-  "author": "Noahpinion",
-  "via": null,
-  "text": "Good cities cannot exist without public order. If you want good urbanism, you MUST get crime and disorder under control first! noahpinion.bl",
-  "why": "More urbanism and crime culture-war commentary."
+  "author": "friedberg",
+  "via": "Noahpinion",
+  "text": "incredibly cruel effort by animal torture lobby fails. their push to rescind state’s rights to impose standards of ethical treatment of anim",
+  "why": "Political lobbying news about animal rights; outside his core focus areas."
  },
  {
   "rank": 77,
   "kept": false,
-  "score": 2,
-  "topic": "econ-progress",
-  "author": "Zoe_ZouYi",
-  "via": "Noahpinion",
-  "text": "During COVID, I witnessed countless anti-Asian attacks in NYC. I chased down a man who punched an elderly Asian couple in the head in Brookl",
-  "why": "Culture war and crime discourse."
+  "score": 3,
+  "topic": "frontier-ai",
+  "author": "_philschmid",
+  "via": null,
+  "text": "Happy 3rd. And we are still so early. 👀 Posted Dec 7, 2026 at 3:50AM",
+  "why": "Just an anniversary post for a model announcement."
  },
  {
   "rank": 78,
   "kept": false,
-  "score": 2,
-  "topic": "econ-progress",
-  "author": "Noahpinion",
-  "via": null,
-  "text": "Remember, the reason America feels like a less developed country than most places in Europe or Asia, despite being much richer, is just CRIM",
-  "why": "More crime and urbanism discourse."
+  "score": 3,
+  "topic": "builders-craft",
+  "author": "paolino",
+  "via": "kieranklaassen",
+  "text": "Spotifast is on Wired! wired.com/story/somebody… Posted Dec 6, 2026 at 10:32AM",
+  "why": "Pure self-promotion for an app feature in Wired."
  },
  {
   "rank": 79,
   "kept": false,
-  "score": 2,
-  "topic": "econ-progress",
-  "author": "annaschecter",
-  "via": "Noahpinion",
-  "text": "The annual number of reported felony assaults rose 41% in New York City between 2019 and 2025, from 20,864 to 29,474. And reported felony as",
-  "why": "Crime statistics reporting."
+  "score": 3,
+  "topic": "frontier-ai",
+  "author": "krishnanrohit",
+  "via": null,
+  "text": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it's a big deal. No, we can't give you all the details ",
+  "why": "Vague hype and engagement bait without revealing the actual substance."
  },
  {
   "rank": 80,
   "kept": false,
-  "score": 2,
-  "topic": "econ-progress",
-  "author": "ajlamesa",
-  "via": "Noahpinion",
-  "text": "Another subway murder in New York and the year isn't over yet. The subway has likely had more homicides this year than any other metro syste",
-  "why": "Crime and policing discourse."
+  "score": 3,
+  "topic": "builders-craft",
+  "author": "_jimmyrose",
+  "via": "asmartbear",
+  "text": "Oh man I've never been so nervous to guest on a podcast. This was such an epic chat about how we can replicate what we've done in Australia ",
+  "why": "Standard podcast promotion."
  },
  {
   "rank": 81,
   "kept": false,
-  "score": 2,
-  "topic": "econ-progress",
-  "author": "punished_daniel",
-  "via": "Noahpinion",
-  "text": "I guess what makes me feel terrible, beyond ethnic solidarity, is that he kind of represents the American dream. He goes to work, doesn't br",
-  "why": "Culture war and crime discourse."
+  "score": 3,
+  "topic": "ai-engineering",
+  "author": "dexhorthy",
+  "via": null,
+  "text": "full talk: youtube.com/watch?v=-NFMsM… Posted Dec 6, 2026 at 9:30PM",
+  "why": "Bare link without context."
  },
  {
   "rank": 82,
   "kept": false,
-  "score": 2,
+  "score": 3,
   "topic": "econ-progress",
-  "author": "Noahpinion",
+  "author": "GaryMarcus",
   "via": null,
-  "text": "This is true. This is also the fundamental root of antisemitism. Posted Dec 5, 2026 at 11:52PM",
-  "why": "Culture war and crime discourse."
+  "text": "If you don’t remember the Arthur Andersen accounting scandal, it might be a good time to get familiar. en.wikipedia.org/wiki/Arthur_An… Post",
+  "why": "Vague historical comparison to current tech drama without deep analysis."
  },
  {
   "rank": 83,
   "kept": false,
-  "score": 2,
-  "topic": "econ-progress",
-  "author": "AmusedToDeath1",
-  "via": "Noahpinion",
-  "text": "There's something to be said that a lot of NYC politicos definitely thought this was just going to be another subway attack where they could",
-  "why": "Politics and crime discourse."
+  "score": 3,
+  "topic": "ai-engineering",
+  "author": "dexhorthy",
+  "via": null,
+  "text": "full episode: youtu.be/pg9lbGDUZUs Posted Dec 6, 2026 at 7:00PM",
+  "why": "Bare link without context."
  },
  {
   "rank": 84,
   "kept": false,
-  "score": 2,
-  "topic": "econ-progress",
-  "author": "johnloeber",
-  "via": "Noahpinion",
-  "text": "1960-2000: social science research figured out  ~everything about crime, violence, recidivism, integration, iq, heritability, etc. [awkward ",
-  "why": "Culture war and crime discourse."
+  "score": 3,
+  "topic": "frontier-ai",
+  "author": "GaryMarcus",
+  "via": null,
+  "text": "The dominos are poised to fall. And this doesn’t even mention the CIA director expressing concerns about Huang. Nobody should be surprised i",
+  "why": "Speculative doom-casting about Nvidia's stock price."
  },
  {
   "rank": 85,
   "kept": false,
-  "score": 2,
-  "topic": "tools-for-thought",
-  "author": "every",
-  "via": null,
-  "text": "Every is on sale. Get 40% off: every.to/holiday/offer?… Posted Dec 5, 2026 at 10:02PM",
-  "why": "Pure promotional tweet for a sale."
+  "score": 3,
+  "topic": "ai-engineering",
+  "author": "hugobowne",
+  "via": "sh_reya",
+  "text": "Never leaving this platform. Such high value real time convos about our space 👇 Posted Dec 6, 2026 at 11:01AM",
+  "why": "Just meta-commentary praising Twitter."
  },
  {
   "rank": 86,
   "kept": false,
-  "score": 2,
-  "topic": "econ-progress",
-  "author": "ajlamesa",
+  "score": 3,
+  "topic": "rationality",
+  "author": "cartoon_magoo",
   "via": "Noahpinion",
-  "text": "In absolute numbers, New York City may have the world's most deadly metro system. (Please correct me if I'm wrong.) Yes, the system is very ",
-  "why": "Crime and urbanism discourse."
+  "text": "special case of the general observation that 20th century socialism was about \"rationalizing society\" and winning by out-industrializing the",
+  "why": "Political theory dunking on modern leftists' views on crime."
  },
  {
   "rank": 87,
   "kept": false,
   "score": 2,
-  "topic": "econ-progress",
-  "author": "Noahpinion",
-  "via": null,
-  "text": "Good urbanism requires public safety. If the train is too dangerous to ride, people won't pay for it. Public safety has to come first. Poste",
-  "why": "Crime and urbanism discourse."
+  "topic": "parenting-education",
+  "author": "daisychristo",
+  "via": "C_Hendrick",
+  "text": "This is just going from bad to worse. The interviewer mentions Gove and the Labour minister just starts randomly babbling about Latin and fr",
+  "why": "UK political dunking and culture-war debate, which falls into the anti-taste category."
  },
  {
   "rank": 88,
   "kept": false,
   "score": 2,
-  "topic": "econ-progress",
+  "topic": "frontier-ai",
   "author": "GaryMarcus",
   "via": null,
-  "text": "President Trump, quite possibly brought Jensen, a man at the center of the American AI industry, on trip to China that involved a booty call",
-  "why": "Politics and culture war rage-bait."
+  "text": "first the white house screwed nvidia by forcing them to take back Jensen prematurely and now this 🤦‍♂️ Posted Dec 7, 2026 at 8:13AM",
+  "why": "Pure dunking and drama about Nvidia's CEO, lacking substantive analysis."
  },
  {
   "rank": 89,
   "kept": false,
   "score": 2,
-  "topic": "econ-progress",
-  "author": "GaryMarcus",
+  "topic": "rationality",
+  "author": "Noahpinion",
   "via": null,
-  "text": "Honestly, how could people like Gavin Baker, Elon Musk, and Bill Ackman have rushed to demand Jensen’s return without waiting to see how bad",
-  "why": "Politics and culture war rage-bait."
+  "text": "How I feel reading Viet Thanh Nguyen write about current events: Posted Dec 7, 2026 at 5:21AM",
+  "why": "Pure culture-war outrage and dunking on academic responses to crime."
  },
  {
   "rank": 90,
   "kept": false,
-  "score": 1,
-  "topic": "econ-progress",
-  "author": "RichardHanania",
+  "score": 2,
+  "topic": "rationality",
+  "author": "Noahpinion",
+  "via": null,
+  "text": "Fund the police Posted Dec 7, 2026 at 5:04AM",
+  "why": "Political debate about policing and crime, falling into the culture-war anti-taste."
+ },
+ {
+  "rank": 91,
+  "kept": false,
+  "score": 2,
+  "topic": "frontier-ai",
+  "author": "GordonGChang",
+  "via": "GaryMarcus",
+  "text": "Nvidia’s board must fire Jensen Huang immediately. He showed a fundamental lack of judgment in continuing the relationship with Alice Huang.",
+  "why": "More CEO drama and scandal news without technical or business substance."
+ },
+ {
+  "rank": 92,
+  "kept": false,
+  "score": 2,
+  "topic": "frontier-ai",
+  "author": "GaryMarcus",
+  "via": null,
+  "text": "when it rains it pours. nvidia is in a monsoon. Posted Dec 7, 2026 at 4:41AM",
+  "why": "Legal drama surrounding Nvidia's CEO, lacking substantive tech or econ insights."
+ },
+ {
+  "rank": 93,
+  "kept": false,
+  "score": 2,
+  "topic": "rationality",
+  "author": "jaymart222",
   "via": "Noahpinion",
-  "text": "Public executions here would be healthy. Posted Dec 5, 2026 at 9:13PM",
-  "why": "Extreme rage-bait and culture-war dunking."
+  "text": "New York is not nearly as dangerous as it once was, or as scary as the right wants you to believe. However the subways are not as safe as th",
+  "why": "Local crime statistics debate, not relevant to his core interests."
+ },
+ {
+  "rank": 94,
+  "kept": false,
+  "score": 2,
+  "topic": "rationality",
+  "author": "ad_mastro",
+  "via": "Noahpinion",
+  "text": "It's curious how often when progressives talk about crime it's from an implicitly healthy, young, able-bodied, male perspective. If you're e",
+  "why": "Culture-war commentary on crime and progressive politics."
+ },
+ {
+  "rank": 95,
+  "kept": false,
+  "score": 2,
+  "topic": "rationality",
+  "author": "Unlearned_Hand",
+  "via": "Noahpinion",
+  "text": "I think most people accept that sometimes (rarely!), senseless violence is going to happen out of the blue from someone who's never had any ",
+  "why": "More debate on crime and incapacitation, outside his core interests."
+ },
+ {
+  "rank": 96,
+  "kept": false,
+  "score": 2,
+  "topic": "econ-progress",
+  "author": "Noahpinion",
+  "via": null,
+  "text": "FUCK YEAHHHHHHHHHH ♥️♥️♥️♥️♥️ Posted Dec 7, 2026 at 3:30AM",
+  "why": "Pure reaction post to political lobbying news."
+ },
+ {
+  "rank": 97,
+  "kept": false,
+  "score": 2,
+  "topic": "econ-progress",
+  "author": "joshbalk",
+  "via": "Noahpinion",
+  "text": "We won. Save Our Bacon is OUT of the Farm Bill. Against seemingly impossible odds, we defeated some of the most powerful agricultural lobbyi",
+  "why": "Political lobbying news about animal rights."
+ },
+ {
+  "rank": 98,
+  "kept": false,
+  "score": 2,
+  "topic": "econ-progress",
+  "author": "Liv_Boeree",
+  "via": "Noahpinion",
+  "text": "WE DID IT GUYS!!!! WE WON!!!!!!!!!!!!!! Thank you so much everyone of you who lobbied against this evil, you guys are heroes!! Posted Dec 7,",
+  "why": "Political lobbying news about animal rights."
+ },
+ {
+  "rank": 99,
+  "kept": false,
+  "score": 2,
+  "topic": "rationality",
+  "author": "mitsuhiko",
+  "via": null,
+  "text": "It's not just civilians. x.com/nexta_tv/statu… Posted Dec 7, 2026 at 12:21AM",
+  "why": "Tragic war story, but outside his curated topics of interest."
+ },
+ {
+  "rank": 100,
+  "kept": false,
+  "score": 2,
+  "topic": "rationality",
+  "author": "YIMBYLAND",
+  "via": "Noahpinion",
+  "text": "Reopen the institutions. I’m so tired, man. Posted Dec 6, 2026 at 6:57PM",
+  "why": "Reactionary post about crime and mental health institutions."
+ },
+ {
+  "rank": 101,
+  "kept": false,
+  "score": 2,
+  "topic": "ai-essays",
+  "author": "GaryMarcus",
+  "via": null,
+  "text": "Andy Masley caught me in a gotcha but was deceptive in how he presented it. It turns out that I did use the the term stochastic parrot a han",
+  "why": "Pure Twitter beef and self-defense."
+ },
+ {
+  "rank": 102,
+  "kept": false,
+  "score": 2,
+  "topic": "rationality",
+  "author": "Noahpinion",
+  "via": null,
+  "text": "Are you kidding me?! The finding part is done AFTER the criminals commit the crime. Most of the people out there doing violent crimes are th",
+  "why": "Angry political debate about crime policies."
+ },
+ {
+  "rank": 103,
+  "kept": false,
+  "score": 2,
+  "topic": "tools-for-thought",
+  "author": "every",
+  "via": null,
+  "text": "Get Every for 40% off: every.to/holiday/offer?… Posted Dec 6, 2026 at 3:56PM",
+  "why": "Pure promotional discount code."
+ },
+ {
+  "rank": 104,
+  "kept": false,
+  "score": 1,
+  "topic": "rationality",
+  "author": "NYCMayor",
+  "via": "Noahpinion",
+  "text": "I just got off the phone with President Trump. I requested that he grant visas to the families of the New Yorkers who tragically lost their ",
+  "why": "Local political announcement, completely outside his reading taste."
  }
 ]
