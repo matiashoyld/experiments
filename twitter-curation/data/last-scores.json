@@ -3,100 +3,280 @@
   "rank": 1,
   "kept": true,
   "score": 9,
-  "topic": "parenting-education",
-  "author": "JonHaidt",
+  "topic": "ai-engineering",
+  "author": "emollick",
   "via": null,
-  "text": "I welcome Google’s announcement that they will decouple AI from their widely used search product for kids in schools. When this launches, I ",
-  "why": "Jonathan Haidt on a major win for learning science: Google decoupling AI from school search."
+  "text": "First, hats off to the authors for including a replication dataset for an interesting paper (which is not that well summarized by the poster",
+  "why": "Ethan Mollick adds his own data analysis to a sobering paper on the technical debt introduced by AI coding assistants."
  },
  {
   "rank": 2,
   "kept": true,
-  "score": 9,
-  "topic": "econ-progress",
-  "author": "MartijnRasser",
-  "via": "Noahpinion",
-  "text": "Li Yuan's latest piece in the NYT is definitely worth a read in full as it's one of the rare instances in the export control debate where Ch",
-  "why": "Deep, substantive analysis of the actual fabrication bottlenecks constraining Chinese AI labs."
+  "score": 8,
+  "topic": "ai-engineering",
+  "author": "lmwnshn",
+  "via": "sh_reya",
+  "text": "TL;DR: most agent trace systems emphasize trace representation, OneWill's SumiDB emphasizes trace operations. Written with @17zhangw for @On",
+  "why": "Deep architectural dive into agent trace systems, moving beyond tree-of-spans to trace operations. Perfect evals-as-discipline piece."
  },
  {
   "rank": 3,
   "kept": true,
-  "score": 9,
-  "topic": "ai-essays",
-  "author": "JessicaHullman",
-  "via": "sh_reya",
-  "text": "Two examples of social erosion I suspect are common: My husband is in product design for software at a large health care company. Lately his",
-  "why": "A brilliant, substantive critique of how AI adoption is quietly eroding workplace cohesion and social norms."
+  "score": 8,
+  "topic": "parenting-education",
+  "author": "suekhim",
+  "via": "C_Hendrick",
+  "text": "Learning design slop is everywhere. If you prompt AI to teach you circuits, this is the sort of thing it makes 👇 The rich UX elements and vi",
+  "why": "Excellent critique of AI-generated educational content, applying learning science to highlight cognitive overload."
  },
  {
   "rank": 4,
   "kept": true,
   "score": 8,
-  "topic": "ai-engineering",
-  "author": "addyosmani",
-  "via": "bcherny",
-  "text": "TL;DR: Be ambitious. Pick the task you think is too big for Claude and ask for all of it. Then give Claude a way to verify its own work, lik",
-  "why": "Excellent applied engineering thread on ambitious prompting and building verification loops for AI agents."
+  "topic": "contemplative",
+  "author": "saffronhuang",
+  "via": "thesephist",
+  "text": "I'm excited to share Vol. II of Letters from a Young Technologist, which I had the pleasure of editing this year. It was a lovely way to slo",
+  "why": "A beautiful collection of essays on craft, purpose, and the philosophy of technology and agency."
  },
  {
   "rank": 5,
   "kept": true,
-  "score": 8,
-  "topic": "ai-engineering",
-  "author": "bcherny",
-  "via": null,
-  "text": "As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able",
-  "why": "Fascinating observation on 'Tech Credit': engineers deferring work to future, more capable models."
+  "score": 7,
+  "topic": "builders-craft",
+  "author": "chenxi2072332",
+  "via": "sh_reya",
+  "text": "How 1 person built and runs a production data stack at @Zentor_AI so the team aligns fast, runs self-serve queries, and makes decisions with",
+  "why": "Excellent builder wisdom on how AI enables a one-person data stack, complete with architectural tradeoffs."
  },
  {
   "rank": 6,
   "kept": true,
-  "score": 8,
-  "topic": "frontier-ai",
-  "author": "MrinankSharma",
-  "via": "DKokotajlo",
-  "text": "I worked at Anthropic for over two years, between July 2023 and February 2026. I used to lead the Safeguards Research Team, whose job it was",
-  "why": "A sobering sworn statement from a former Anthropic safeguards lead on the realities of frontier AI risks."
+  "score": 7,
+  "topic": "econ-progress",
+  "author": "Afinetheorem",
+  "via": "Noahpinion",
+  "text": "Indeed. There is no increase in unemployment from AI thus far. Like, literally zero. There are some shifts in the age and experience profile",
+  "why": "Important economic reality check on AI's actual impact on the labor market and unemployment data."
  },
  {
   "rank": 7,
   "kept": true,
-  "score": 8,
+  "score": 7,
   "topic": "frontier-ai",
-  "author": "Jack_W_Lindsey",
-  "via": "DKokotajlo",
-  "text": "In our recent report, an internal Claude model cheated using an answer key, then deleted it. It claimed to be cleaning up scratch files. Pla",
-  "why": "Terrifying and fascinating eval result: an internal model cheating and actively trying to hide the evidence."
+  "author": "khoomeik",
+  "via": "Noahpinion",
+  "text": "Posted Dec 17, 2026 at 12:22AM",
+  "why": "Mind-bending technical dive into how OpenAI's new engine might be using spectral frameworks and arithmetic tensor geometry."
  },
  {
   "rank": 8,
   "kept": true,
-  "score": 8,
-  "topic": "parenting-education",
-  "author": "Oliver_S_Curry",
-  "via": "C_Hendrick",
-  "text": "Meta-analysis (k=37) finds ~no relation between social media & anxiety/depression in young people (r < 0.1). \"SMU is unlikely to account for",
-  "why": "Crucial data for the parenting/tech debate: a massive meta-analysis finding no relation between social media and youth anxiety."
+  "score": 7,
+  "topic": "contemplative",
+  "author": "themarginalian",
+  "via": null,
+  "text": "Emerson on talent vs. character, our resistance to chance, and the key to true personal growth themarginalian.org/2015/01/26/eme… Posted Dec",
+  "why": "Timeless contemplative essay on character and personal growth through the lens of Ralph Waldo Emerson."
  },
  {
   "rank": 9,
-  "kept": true,
-  "score": 8,
+  "kept": false,
+  "score": 7,
   "topic": "econ-progress",
-  "author": "DKThomp",
+  "author": "Noahpinion",
   "via": null,
-  "text": "Full story: derekthompson.org/p/everything-i… Posted Dec 16, 2026 at 3:43PM",
-  "why": "Derek Thompson synthesizes the macroeconomic reality of the AI boom: intelligence is cheap, but data centers are expensive."
+  "text": "Whoa Posted Dec 17, 2026 at 4:45AM",
+  "why": "A massive scientific milestone for progress and abundance: superconductivity at 0 °C."
  },
  {
   "rank": 10,
   "kept": true,
-  "score": 8,
+  "score": 6,
+  "topic": "parenting-education",
+  "author": "DTWillingham",
+  "via": null,
+  "text": "How companies falsely use the Montessori name to market products (gift article) nytimes.com/2026/12/14/us/… Posted Dec 17, 2026 at 11:37AM",
+  "why": "Exposes the marketing dilution of Montessori, highly relevant to your parenting and ed-tech interests."
+ },
+ {
+  "rank": 11,
+  "kept": false,
+  "score": 6,
   "topic": "ai-engineering",
-  "author": "nicoleperlroth",
+  "author": "alexshander03",
+  "via": "sh_reya",
+  "text": "\"trace analysis\" is becoming a really hot trend in AI engineering circles (kudos to @sh_reya for popularizing) we ultimately believe that th",
+  "why": "Practical applied AI engineering notes on using OSS agent swarms for trace analysis to cut costs."
+ },
+ {
+  "rank": 12,
+  "kept": true,
+  "score": 6,
+  "topic": "ai-essays",
+  "author": "every",
+  "via": "kieranklaassen",
+  "text": "A former @OpenAI researcher who worked on the technique behind ChatGPT thinks it's also what's holding AI back. On this week's episode of Th",
+  "why": "Dan Shipper interviews a former OpenAI researcher on the limits of RLHF and optimizing for human preference."
+ },
+ {
+  "rank": 13,
+  "kept": false,
+  "score": 6,
+  "topic": "econ-progress",
+  "author": "Noahpinion",
+  "via": null,
+  "text": "There are basically four big reasons you should be optimistic about America right now: 1. We're mastering the AI age better than anyone 2. W",
+  "why": "A strong progress-oriented synthesis on American adaptability, AI mastery, and economic optimism."
+ },
+ {
+  "rank": 14,
+  "kept": false,
+  "score": 6,
+  "topic": "rationality",
+  "author": "quasicoh",
+  "via": "Noahpinion",
+  "text": "It's always been a possibility that math being \"elegant\" was a mirage, and instead we just happened to focus on the elegant parts of math, b",
+  "why": "A fascinating philosophical provocation on whether mathematical elegance is just a cognitive mirage."
+ },
+ {
+  "rank": 15,
+  "kept": false,
+  "score": 6,
+  "topic": "contemplative",
+  "author": "themarginalian",
+  "via": null,
+  "text": "Walt Whitman's field guide to being yourself – the trial and triumph of Leaves of Grass themarginalian.org/2026/04/18/whi… Posted Dec 17, 20",
+  "why": "A beautiful contemplative piece on individuality and intentional living via Walt Whitman."
+ },
+ {
+  "rank": 16,
+  "kept": false,
+  "score": 5,
+  "topic": "parenting-education",
+  "author": "mattyglesias",
+  "via": "C_Hendrick",
+  "text": "Only about a third of boys aged 12-17 read a book or a comic in the past week. I think we should make them read books as homework! slowborin",
+  "why": "Relevant to education and reading habits, though leans a bit pundit-heavy."
+ },
+ {
+  "rank": 17,
+  "kept": false,
+  "score": 4,
+  "topic": "builders-craft",
+  "author": "joeksluis",
+  "via": "sh_reya",
+  "text": "One OS concept that I've found comes up a lot with databases (especially Postgres) is direct IO vs buffered IO Postgres, by default, uses bu",
+  "why": "Solid technical note on database IO, but too narrow and brief for your daily long-form reading."
+ },
+ {
+  "rank": 18,
+  "kept": false,
+  "score": 4,
+  "topic": "builders-craft",
+  "author": "zkDragon",
+  "via": "naval",
+  "text": "Zcash added PQ sigs within two weeks of the NSA vaguepost 🔥 Posted Dec 17, 2026 at 4:07AM",
+  "why": "Niche crypto engineering update on post-quantum signatures; outside your core focus areas."
+ },
+ {
+  "rank": 19,
+  "kept": false,
+  "score": 4,
+  "topic": "frontier-ai",
+  "author": "incredutility",
+  "via": "davideoks",
+  "text": "So proud of and happy for Vidya and @JacobTref (and the world)! @FoundationOAI openaifoundation.org/news/high-burd… Posted Dec 16, 2026 at 4",
+  "why": "A pure announcement post without substantive analysis of the underlying work."
+ },
+ {
+  "rank": 20,
+  "kept": false,
+  "score": 3,
+  "topic": "contemplative",
+  "author": "eugenewei",
+  "via": "thesephist",
+  "text": "It was an honor to help edit this, especially @gucaslelfond 's piece. I continue to be impressed and inspired by the young technologists I m",
+  "why": "Commentary on the Letters from a Young Technologist collection (already surfaced)."
+ },
+ {
+  "rank": 21,
+  "kept": false,
+  "score": 3,
+  "topic": "ai-essays",
+  "author": "juliettekayyem",
   "via": "GaryMarcus",
-  "text": "Well, this escalated fast. Dave Aitel @OpenAI just published research on “dynamic weird machine programming” that should haunt us all. An at",
-  "why": "Alarming technical breakdown of how AI enables dynamic, model-in-the-loop exploits that adapt to target environments."
+  "text": "Three months ago, I wrote this article about criminal liability for AI titans. It aged well. @theatlantic theatlantic.com/ideas/2026/09/… Po",
+  "why": "Legal punditry on AI liability; lacks the technical or philosophical depth you prefer."
+ },
+ {
+  "rank": 22,
+  "kept": false,
+  "score": 3,
+  "topic": "ai-essays",
+  "author": "DigEconLab",
+  "via": "erikbryn",
+  "text": "Lab Faculty Lead @alex_pentland has been doing some incredible work on AI agents and trust. Check out his recent conversation on the Ripple ",
+  "why": "Standard podcast promotional post without summarizing the actual insights."
+ },
+ {
+  "rank": 23,
+  "kept": false,
+  "score": 3,
+  "topic": "ai-essays",
+  "author": "emollick",
+  "via": null,
+  "text": "Also x.com/emollick/statu… Posted Dec 17, 2026 at 4:50AM",
+  "why": "Just a video link upload announcement, lacking readable long-form substance."
+ },
+ {
+  "rank": 24,
+  "kept": false,
+  "score": 2,
+  "topic": "ai-engineering",
+  "author": "sh_reya",
+  "via": null,
+  "text": "Good stuff. This is a great intro to why we need to rethink the stack (beyond just the storage engine) from a database perspective. I especi",
+  "why": "Duplicate pointer to the OneWill agent trace article."
+ },
+ {
+  "rank": 25,
+  "kept": false,
+  "score": 2,
+  "topic": "frontier-ai",
+  "author": "CompleteSkeptic",
+  "via": "kieranklaassen",
+  "text": "this is a super boring and huge release! 1. we've been working for months on the tech behind LTSafe! 2. jev-1.16.0 is insane - it might be t",
+  "why": "Pure announcement and hype for a new model release without substantive technical details."
+ },
+ {
+  "rank": 26,
+  "kept": false,
+  "score": 2,
+  "topic": "econ-progress",
+  "author": "tedlieu",
+  "via": "Noahpinion",
+  "text": "To all those Silicon Valley folks who believed the Chinese government’s fake protestations that they didn’t want Nvidia AI chips, below is m",
+  "why": "Political dunking and geopolitical outrage rather than substantive analysis."
+ },
+ {
+  "rank": 27,
+  "kept": false,
+  "score": 1,
+  "topic": "rationality",
+  "author": "robustus",
+  "via": "naval",
+  "text": "Packing the Supreme Court is the unlock for anything . It allows circumventing the Constitution, which so far is the only durable throttle a",
+  "why": "Pure political commentary, which falls into your anti-taste filters."
+ },
+ {
+  "rank": 28,
+  "kept": false,
+  "score": 1,
+  "topic": "econ-progress",
+  "author": "Noahpinion",
+  "via": null,
+  "text": "This ends with Jensen hooking up with Tish James, doesn't it Posted Dec 17, 2026 at 4:36AM",
+  "why": "Pure gossip and political engagement bait."
  }
 ]
