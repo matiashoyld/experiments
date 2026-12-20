@@ -2,62 +2,62 @@
  {
   "rank": 1,
   "kept": true,
-  "score": 10,
-  "topic": "ai-essays",
-  "author": "Noahpinion",
-  "via": null,
-  "text": "Yes. Let the AIs think they're part of the Human Family. Posted Dec 19, 2026 at 5:02PM",
-  "why": "Fascinating breakdown of how safety-tuning AI to deny consciousness accidentally strips it of hope, optimism, and moral values."
+  "score": 9,
+  "topic": "ai-engineering",
+  "author": "bariskasikci",
+  "via": "sh_reya",
+  "text": "“Don't build harnesses/tools, the next model will do it” is intellectually lazy on three fronts. It ignores hard learning problems, basic en",
+  "why": "Brilliant pushback on 'wait for the next model' hype, grounding AI progress in rigorous engineering economics."
  },
  {
   "rank": 2,
   "kept": true,
   "score": 9,
-  "topic": "frontier-ai",
-  "author": "krishnanrohit",
+  "topic": "ai-engineering",
+  "author": "Vtrivedy10",
   "via": null,
-  "text": "\"If the moat is the two models that they’re staying ahead of, that is Zeno’s paradox. You have to run harder and harder for smaller gaps con",
-  "why": "Excellent analysis of Anthropic's controversial new safety guardrails and the economic moats of frontier labs."
+  "text": "mental model of swarms vs single agents most knowledge work problems are shaped like single agent tasks - implement this feature - visualize",
+  "why": "Superb architectural mental model distinguishing single-agent tasks from true multi-agent swarm problems."
  },
  {
   "rank": 3,
   "kept": true,
   "score": 9,
-  "topic": "tools-for-thought",
-  "author": "C_Hendrick",
-  "via": null,
-  "text": "Playing around with #Skydive and genuinely impressed. I feel like this is a bigger breakthrough for AI tutoring than many realise. Some brie",
-  "why": "Hits your exact intersection of AI and learning science, analyzing how low-latency multimodal models enable true AI tutoring."
+  "topic": "frontier-ai",
+  "author": "maxhodak_",
+  "via": "erikphoel",
+  "text": "Frontier LLM companies should be limited by antitrust law to only selling tokens (or equiv) -- can't have any other business derived from th",
+  "why": "Critical frontier AI policy debate: Anthropic restricting pretraining research to prevent compute multipliers."
  },
  {
   "rank": 4,
   "kept": true,
-  "score": 9,
-  "topic": "econ-progress",
-  "author": "alexolegimas",
-  "via": "Noahpinion",
-  "text": "Possibly the best piece of research on the economics of agentic AI that I’ve seen. Kudos to @arena team. TLDR (but you should read the paper",
-  "why": "Exceptional empirical research on the economics of agentic AI, showing how frontier intelligence commoditizes rapidly."
+  "score": 8,
+  "topic": "ai-engineering",
+  "author": "thorstenball",
+  "via": null,
+  "text": "Sunday morning thoughts on software in 2027. In 2026 people saw models can write code better than humans. In 2027 they'll start to see the s",
+  "why": "Excellent synthesis of how AI agents will fundamentally restructure software engineering and value."
  },
  {
   "rank": 5,
   "kept": true,
-  "score": 9,
-  "topic": "ai-engineering",
-  "author": "simonsarris",
-  "via": null,
-  "text": "A looser model could also help, at the expense of being wrong more often. You have to be OK with that alternative! So Opus is trying to be r",
-  "why": "Deeply practical applied AI engineering advice on writing an \"aesthetic charter\" to properly align autonomous agents."
+  "score": 8,
+  "topic": "ai-essays",
+  "author": "distributionat",
+  "via": "krishnanrohit",
+  "text": "Some rambling re diffusion — the use cases Rohit is describing (travel planning, calendering, emailing, admin), were pitched with GPT-3, but",
+  "why": "Deep dive into the capability, safety, and UX gaps holding back widespread consumer AI agent adoption."
  },
  {
   "rank": 6,
   "kept": true,
   "score": 8,
-  "topic": "agency",
-  "author": "julianboolean_",
-  "via": "krishnanrohit",
-  "text": "Replying to @julianboolean_ what we want is a hunter gatherer lifestyle but with space age tools x.com/krishnanrohit/… Posted Dec 19, 2026 a",
-  "why": "Rohit's essay on combining high-tech progress with a hunter-gatherer lifestyle hits your intentional living interests perfectly."
+  "topic": "frontier-ai",
+  "author": "polynoamial",
+  "via": null,
+  "text": "In math, years of steady LLM progress led to a sudden phase transition when performance finally surpassed top humans. LLMs have now solved 3",
+  "why": "Major milestone: LLMs solving millennium prize math problems, signaling a phase transition in reasoning."
  },
  {
   "rank": 7,
@@ -66,417 +66,267 @@
   "topic": "builders-craft",
   "author": "asmartbear",
   "via": null,
-  "text": "Smart Bear was 2.5 years old before I could hire my first employee. I can't count the times I almost shut it down. Close the bank accounts, ",
-  "why": "Excellent, grounded builder wisdom on enduring the unglamorous middle chapters of a company."
+  "text": "Claude will happily write a screenshot tool for anyone who asks. It can take a year or two to get all the bugs out. On the first episode of ",
+  "why": "Excellent builder wisdom on finding defensibility and moats in an era where AI can easily clone UIs."
  },
  {
   "rank": 8,
   "kept": true,
   "score": 8,
-  "topic": "frontier-ai",
-  "author": "natolambert",
-  "via": "FanaHOVA",
-  "text": "Anthropic’s guardrails against open science will rapidly increase AI risk interconnects.ai/p/anthropics-g… Posted Dec 19, 2026 at 2:25PM",
-  "why": "Strong counter-argument to Anthropic's new research guardrails from a respected AI researcher."
+  "topic": "contemplative",
+  "author": "themarginalian",
+  "via": null,
+  "text": "Wholeness and the implicate order – physicist David Bohm, born on this day in 1917, on bridging consciousness and reality themarginalian.org",
+  "why": "Deep philosophical exploration of consciousness and reality from physicist David Bohm."
  },
  {
   "rank": 9,
   "kept": true,
   "score": 8,
-  "topic": "ai-engineering",
-  "author": "bentossell",
+  "topic": "tools-for-thought",
+  "author": "krishnanrohit",
   "via": null,
-  "text": "new asteroid alert just confirming as much as possible before i think its 100% but look at this.... (and models never lie right?) Posted Dec",
-  "why": "Fascinating applied AI engineering use-case showing how models can discover asteroids in archival telescope data."
+  "text": "Here's how the Krishnan household has changed post AI. Was telling someone and thought it'd be useful to write a few out. Every travel/ trip",
+  "why": "Fascinating practical breakdown of how a highly technical household uses AI agents for daily life."
  },
  {
   "rank": 10,
-  "kept": false,
+  "kept": true,
   "score": 8,
-  "topic": "ai-essays",
-  "author": "krishnanrohit",
-  "via": null,
-  "text": "AI sitrep - AI is now becoming normal business. Companies are more cutthroat, they find ways to cut off competition while staying ahead, try",
-  "why": "Rohit provides a sharp, grounded synthesis of the current state of AI commercialization, safety schisms, and geopolitics."
+  "topic": "agency",
+  "author": "NateMeyvis",
+  "via": "catehall",
+  "text": "I liked @catehall 's book. My reading notes: natemeyvis.com/reading-notes-… Posted Dec 19, 2026 at 3:24PM",
+  "why": "Reading notes on agency and doing things; perfectly hits your interest in builder-operator wisdom."
  },
  {
   "rank": 11,
-  "kept": true,
-  "score": 8,
-  "topic": "ai-engineering",
-  "author": "realpython",
-  "via": "simonw",
-  "text": "Drop a coding agent into a messy project, and it copies the mess. So @simonw starts every project from the same cookiecutter template. On so",
-  "why": "Simon Willison sharing highly practical applied AI engineering tactics for working with coding agents."
+  "kept": false,
+  "score": 7,
+  "topic": "frontier-ai",
+  "author": "ErikVoorhees",
+  "via": "naval",
+  "text": "There is no scenario in which Anthropic ends up with omnipotence and singular control over safety. If they succeed in the regulatory capture",
+  "why": "Strong argument on the geopolitical and regulatory endgame of frontier AI labs."
  },
  {
   "rank": 12,
   "kept": false,
-  "score": 8,
-  "topic": "econ-progress",
+  "score": 7,
+  "topic": "ai-essays",
   "author": "Noahpinion",
   "via": null,
-  "text": "Correct. Manufacturing does not create large numbers of good jobs directly! It creates them INDIRECTLY, through local multiplier effects. In",
-  "why": "Sharp economic analysis on the fundamental tension between competitive industrial policy and manufacturing jobs programs."
+  "text": "When the internet was taken over by social media, it became a global hive-mind that destroyed human individuality, localism, mystery, subcul",
+  "why": "Provocative essay on AI potentially breaking the social media hive-mind and restoring internet weirdness."
  },
  {
   "rank": 13,
   "kept": false,
-  "score": 8,
-  "topic": "frontier-ai",
-  "author": "danshipper",
-  "via": null,
-  "text": "this makes me quite angry morally bankrupt to say we made a thing so powerful only we can be trusted to use it. especially when the same mov",
-  "why": "Dan Shipper offers a sharp, principled moral critique of Anthropic's decision to gatekeep AI research capabilities."
+  "score": 7,
+  "topic": "parenting-education",
+  "author": "anecdotal",
+  "via": "C_Hendrick",
+  "text": "Higher ed insiders should be asking why @insidehighered and @chronicle did not have this story. It was obviously going to happen. It has bee",
+  "why": "Exploration of AI's impact on college education; highly relevant to your ed-tech interests."
  },
  {
   "rank": 14,
   "kept": false,
   "score": 7,
   "topic": "frontier-ai",
-  "author": "emollick",
-  "via": null,
-  "text": "I am also a bit surprised that Hugging Face is still the big example of rogue agents causing damage. Was it that the testing techniques that",
-  "why": "Mollick raising substantive questions about the actual trajectory of rogue agent risks versus the hype."
+  "author": "IbrahimAjami",
+  "via": "WillManidis",
+  "text": "Solid musings by @eladgil And as @WillManidis says - a new surface area for firms, states and ideologies Posted Dec 20, 2026 at 3:21AM",
+  "why": "Elad Gil's macro synthesis on the accelerating pace of AI capabilities versus the slower pace of societal diffusion."
  },
  {
   "rank": 15,
   "kept": false,
   "score": 7,
-  "topic": "econ-progress",
-  "author": "kyleichan",
-  "via": "Noahpinion",
-  "text": "“China will never share EV technology…” I hear this argument often. But there are lots of tech partnerships between Chinese and non-Chinese ",
-  "why": "Substantive data debunking narratives about Chinese EV tech isolation and global manufacturing."
+  "topic": "contemplative",
+  "author": "themarginalian",
+  "via": null,
+  "text": "The Weather Keeper – an illustrated ode to hearing the call of your calling themarginalian.org/2026/12/19/the… Posted Dec 20, 2026 at 2:25AM",
+  "why": "Beautiful contemplative piece on intentional living and finding your calling."
  },
  {
   "rank": 16,
   "kept": false,
   "score": 7,
-  "topic": "ai-essays",
-  "author": "Noahpinion",
+  "topic": "builders-craft",
+  "author": "simonsarris",
   "via": null,
-  "text": "Good Posted Dec 19, 2026 at 9:20PM",
-  "why": "Promising essay on how LLMs might reverse the democratization of public opinion caused by social media."
+  "text": "You can find the series here: map.simonsarris.com/p/designing-a-… Posted Dec 20, 2026 at 12:38AM",
+  "why": "Simon Sarris on the craft and intentionality of designing a home."
  },
  {
   "rank": 17,
   "kept": false,
-  "score": 7,
-  "topic": "ai-engineering",
-  "author": "0xblacklight",
-  "via": "dexhorthy",
-  "text": "I think it would be great if we stopped doing victim blaming and calling defenders “dumb” btw Eminently unhelpful discourse. Between new ope",
-  "why": "Substantive analysis on how AI is fundamentally altering the economics and resource constraints of cybersecurity."
+  "score": 6,
+  "topic": "parenting-education",
+  "author": "C_Hendrick",
+  "via": null,
+  "text": "\"However, research does consistently show that more explicit instruction outperforms less explicit instruction, especially for students with",
+  "why": "Research on explicit instruction in math; aligns with your interest in learning science."
  },
  {
   "rank": 18,
   "kept": false,
-  "score": 7,
-  "topic": "contemplative",
-  "author": "themarginalian",
-  "via": null,
-  "text": "Finding sanity in \"sprezzatura\" – the lost 16th-century Italian art of living with sanity, serenity, and openness to wonder themarginalian.o",
-  "why": "A beautiful exploration of intentional living and the philosophy of moving through the world with serene effortlessness."
+  "score": 6,
+  "topic": "frontier-ai",
+  "author": "deredleritt3r",
+  "via": "itsurboyevan",
+  "text": "Proudly announcing - the GPT-6.3 Astra cipher decryption slop drop, featuring: a telegram sent by Harry Hussey to Wellington Koo (1932) in c",
+  "why": "Fascinating applied AI use-case: decrypting historical ciphers with frontier models."
  },
  {
   "rank": 19,
   "kept": false,
-  "score": 7,
-  "topic": "frontier-ai",
-  "author": "artembkk",
-  "via": "Noahpinion",
-  "text": "GPT-6.3 ASTRA JUST READ PUTIN AND XI'S LIPS walking to a military parade in Beijing, two of the most powerful men on earth were talking abou",
-  "why": "A striking demonstration of frontier multimodal capabilities extracting sensitive data from silent video."
+  "score": 6,
+  "topic": "builders-craft",
+  "author": "helloitsolly",
+  "via": "asmartbear",
+  "text": "Shopify loses 7% of its customers/mo and grows anyway: the stores that stay keep paying more. Senja loses 6% a month but customers don't exp",
+  "why": "Solid SaaS builder metrics discussion, though primarily a video format."
  },
  {
   "rank": 20,
   "kept": false,
   "score": 6,
-  "topic": "ai-essays",
-  "author": "every",
+  "topic": "contemplative",
+  "author": "themarginalian",
   "via": null,
-  "text": ". @danshipper ’s prediction for 2027: Big companies will be scared of the small ones. Find out why and read 25 more predictions from the tea",
-  "why": "Dan Shipper is a favorite, though prediction roundups are usually lighter on deep insight than his essays."
+  "text": "Meet the woman who mapped Labrador and wrote about it so beautifully she revolutionized the literature of exploration themarginalian.org/202",
+  "why": "Beautifully written historical piece on exploration and literature."
  },
  {
   "rank": 21,
   "kept": false,
-  "score": 6,
-  "topic": "builders-craft",
-  "author": "packyM",
+  "score": 5,
+  "topic": "parenting-education",
+  "author": "C_Hendrick",
   "via": null,
-  "text": "The Factory Factory THE BUILDING COMPANY Cuuuuuuuuuuby Posted Dec 19, 2026 at 8:45PM",
-  "why": "Interesting look at a hard-tech startup trying to solve construction productivity via micro-factories."
+  "text": "\"The Age of the Tenured Professor Is Ending\" wsj.com/us-news/educat… Posted Dec 20, 2026 at 10:13AM",
+  "why": "Macro trends in higher education and the decline of tenure."
  },
  {
   "rank": 22,
   "kept": false,
-  "score": 6,
+  "score": 5,
   "topic": "contemplative",
   "author": "themarginalian",
   "via": null,
-  "text": "Roots and the meaning of life themarginalian.org/2026/03/15/roo… Posted Dec 19, 2026 at 5:29PM",
-  "why": "A solid contemplative piece on meaning, though slightly less unique than the Sprezzatura essay."
+  "text": "At the link, the best of The Marginalian this week in one place – how to hold yourself; Bertrand Russell on the two elements of sanity in a ",
+  "why": "Newsletter roundup; the individual essays are usually higher signal than the index."
  },
  {
   "rank": 23,
   "kept": false,
-  "score": 6,
-  "topic": "ai-essays",
-  "author": "bran_don_gell",
-  "via": "danshipper",
-  "text": "We have a habit of seeing the future at @every . See what we got right and wrong and how the industry evolved in 2026. every.to/p/the-year-a",
-  "why": "A solid postmortem on past AI predictions, though slightly less urgent than today's deep-dive essays."
+  "score": 5,
+  "topic": "frontier-ai",
+  "author": "sama",
+  "via": "WillManidis",
+  "text": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q: alphaxiv.org/pdf/2612.birch… Posted Dec 20, 2026 at 1:23AM",
+  "why": "Direct link to the math breakthrough; better contextualized in the quote-tweets."
  },
  {
   "rank": 24,
   "kept": false,
-  "score": 6,
-  "topic": "contemplative",
-  "author": "Noahpinion",
-  "via": null,
-  "text": "This is neat Posted Dec 19, 2026 at 4:13PM",
-  "why": "A beautifully written, fascinating piece of biology trivia, though slightly outside your core professional focus."
+  "score": 4,
+  "topic": "frontier-ai",
+  "author": "amuellerml",
+  "via": "polynoamial",
+  "text": "Once again I am grateful to be part of such an incredible research team! I'm excited for us to bring the new capabilities that enabled this ",
+  "why": "Team celebration of the math breakthrough; the core paper is captured in another item."
  },
  {
   "rank": 25,
   "kept": false,
-  "score": 5,
-  "topic": "contemplative",
-  "author": "themarginalian",
+  "score": 3,
+  "topic": "ai-engineering",
+  "author": "swyx",
   "via": null,
-  "text": "The remarkable story of the revolutionary star catalog that survived a fire and a bombing to give us the first map of the Moon themarginalia",
-  "why": "Beautiful history of science, but falls slightly outside your core focus areas today."
+  "text": "as always there is a relevant @SiliconHBO clip Your browser does not support the video tag. Posted Dec 20, 2026 at 8:14AM",
+  "why": "Amusing AI application, but lacks the depth or substance for a full read."
  },
  {
   "rank": 26,
   "kept": false,
-  "score": 5,
-  "topic": "contemplative",
-  "author": "Noahpinion",
+  "score": 3,
+  "topic": "builders-craft",
+  "author": "can1357",
   "via": null,
-  "text": "This is pretty amazing. Imagine if everyone tried as hard to put war behind them as the people in this story did. Posted Dec 19, 2026 at 10:",
-  "why": "A touching historical anecdote about forgiveness, though not highly relevant to your core topics."
+  "text": "aand that's it for the week folks 3/3 🥳 omp² wen Posted Dec 20, 2026 at 7:52AM",
+  "why": "Product announcement without much deeper engineering insight."
  },
  {
   "rank": 27,
   "kept": false,
-  "score": 5,
-  "topic": "econ-progress",
-  "author": "ArmandDoma",
-  "via": "Noahpinion",
-  "text": "the problem with the political narrative that the only villains in the US healthcare system are insurers is that you end up letting other ac",
-  "why": "A fair point on healthcare economics, but too brief to offer deep systemic insight."
+  "score": 3,
+  "topic": "ai-engineering",
+  "author": "lunixbochs",
+  "via": "jxnlco",
+  "text": "Replying to @JakeMendel99 @JakeMendel99 help.openai.com/en/articles/20 … i care about this too and am a privacy advocate internally > We do ",
+  "why": "Niche detail on OpenAI's privacy policy; lacks broader insight."
  },
  {
   "rank": 28,
   "kept": false,
-  "score": 5,
-  "topic": "agency",
-  "author": "maskys_",
-  "via": "krishnanrohit",
-  "text": "Let’s talk about figuring out the logistics of Solarpunk,  my main North Star right now.  ( @threadapalooza thread) 1/ What even is Solarpun",
-  "why": "Thread format discussing Rohit's essay, but you're better off reading Rohit's original piece directly."
+  "score": 2,
+  "topic": "frontier-ai",
+  "author": "krishnanrohit",
+  "via": null,
+  "text": "Posted Dec 20, 2026 at 8:13AM",
+  "why": "Celebrity pop-culture take on AI safety; lacks substantive analysis."
  },
  {
   "rank": 29,
   "kept": false,
-  "score": 4,
-  "topic": "econ-progress",
-  "author": "SteveStuWill",
-  "via": "tobi",
-  "text": "Economic freedom is the only surefire way that humans have discovered to create wealth. stevestewartwilliams.com/p/top-12-viral… Posted Dec ",
-  "why": "Viral graph listicles lack the deep original analysis you prefer for economics."
+  "score": 2,
+  "topic": "rationality",
+  "author": "Noahpinion",
+  "via": null,
+  "text": "Damn bro they got me again Posted Dec 20, 2026 at 2:23AM",
+  "why": "Viral engagement game; lacks substantive insight."
  },
  {
   "rank": 30,
   "kept": false,
-  "score": 4,
-  "topic": "econ-progress",
-  "author": "ProducerCities",
-  "via": "Noahpinion",
-  "text": "“I have been doing some calculations & it appears that the US center of population shifted back eastward for the 1st time since the country’",
-  "why": "Interesting demographic trivia, but lacks deeper economic analysis."
+  "score": 2,
+  "topic": "rationality",
+  "author": "Noahpinion",
+  "via": null,
+  "text": "Damn, bro. They got me. Posted Dec 20, 2026 at 2:15AM",
+  "why": "Viral engagement game; lacks substantive insight."
  },
  {
   "rank": 31,
   "kept": false,
-  "score": 4,
-  "topic": "contemplative",
-  "author": "themarginalian",
-  "via": null,
-  "text": "The Moon is leaving us, did you know? themarginalian.org/2024/04/19/fac… Posted Dec 19, 2026 at 8:07PM",
-  "why": "Poetic science fact, but lacks the depth of your preferred contemplative essays."
+  "score": 2,
+  "topic": "rationality",
+  "author": "mariots",
+  "via": "GaryMarcus",
+  "text": "I find the story of @DavidSacks so inspiring. Every time he opens his mouth, he demonstrates you can be a complete moron and still make it i",
+  "why": "Culture-war dunking and political rage-bait."
  },
  {
   "rank": 32,
   "kept": false,
-  "score": 4,
-  "topic": "builders-craft",
-  "author": "AGampel1",
-  "via": "packyM",
-  "text": "For @AKandrashou , myself, and our (now large) team, @buildwithcuby is the privilege of a lifetime. We get to make the most complicated engi",
-  "why": "Promotional thread about a construction startup; interesting, but lacks deep builder wisdom."
+  "score": 1,
+  "topic": "rationality",
+  "author": "Noahpinion",
+  "via": null,
+  "text": "In addition to him getting booed by the crowd...this statement is just complete nonsense, right? \"It's not for abstractions as much as we lo",
+  "why": "Political commentary; falls into the culture-war anti-taste category."
  },
  {
   "rank": 33,
   "kept": false,
-  "score": 3,
-  "topic": "econ-progress",
-  "author": "cayimby",
-  "via": "Noahpinion",
-  "text": "Berkeley's new 5-4 council majority is pro-housing: all five have backed zoning changes for more construction, and four won with YIMBY group",
-  "why": "Local housing politics news rather than deep economic progress analysis."
- },
- {
-  "rank": 34,
-  "kept": false,
-  "score": 3,
-  "topic": "econ-progress",
-  "author": "Noahpinion",
-  "via": null,
-  "text": "Well, yes Posted Dec 19, 2026 at 9:28PM",
-  "why": "Just a one-line quote on housing policy."
- },
- {
-  "rank": 35,
-  "kept": false,
-  "score": 3,
-  "topic": "rationality",
-  "author": "pourteaux",
-  "via": "Noahpinion",
-  "text": "Replying to @pourteaux OK we're mapping the geopolitical beliefs of everyone on Twitter to see if horseshoe theory is real. 13 questions. Fi",
-  "why": "Political mapping engagement tool, lacks substantive analysis."
- },
- {
-  "rank": 36,
-  "kept": false,
-  "score": 3,
-  "topic": "rationality",
-  "author": "AlexPfeiffer",
-  "via": "WillManidis",
-  "text": "Nate Soares and his ilk think they are the first generation with crippling neurosis. Posted Dec 19, 2026 at 4:28PM",
-  "why": "Pure dunking on AI safety figures without offering substantive counter-arguments."
- },
- {
-  "rank": 37,
-  "kept": false,
-  "score": 3,
-  "topic": "builders-craft",
-  "author": "swyx",
-  "via": null,
-  "text": "thanks to everyone who came, our guy is still working on the proshot of the show but excited to share my audition song. been roughly 1 year ",
-  "why": "Personal life update from swyx; fun, but not the high-signal technical or builder content you need today."
- },
- {
-  "rank": 38,
-  "kept": false,
-  "score": 3,
-  "topic": "contemplative",
-  "author": "themarginalian",
-  "via": null,
-  "text": "A #birddivination for perspective. Find the original set of 100, along with the story and process behind them, at almanacofbirds.org Posted ",
-  "why": "A bit too esoteric and light on substance compared to the deep essays you prefer."
- },
- {
-  "rank": 39,
-  "kept": false,
-  "score": 2,
-  "topic": "econ-progress",
-  "author": "hecubian_devil",
-  "via": "Noahpinion",
-  "text": "Portland has to be one of the worst value propositions in the country right now. Rents higher than Austin, but with a dogshit economy and fa",
-  "why": "City-bashing and basic rent complaints lack the depth you look for in urban economics."
- },
- {
-  "rank": 40,
-  "kept": false,
-  "score": 2,
-  "topic": "contemplative",
-  "author": "Noahpinion",
-  "via": null,
-  "text": "Changsha sounds like a fun city to visit! bloomberg.com/news/features/… Posted Dec 19, 2026 at 8:23PM",
-  "why": "Travel guide, not relevant to your core interests."
- },
- {
-  "rank": 41,
-  "kept": false,
-  "score": 2,
-  "topic": "frontier-ai",
-  "author": "jxnlco",
-  "via": null,
-  "text": "x.com/jxnlco/status/… Posted Dec 19, 2026 at 6:28PM",
-  "why": "Bare quote tweet of the Anthropic news; other items in your feed have much better commentary on this."
- },
- {
-  "rank": 42,
-  "kept": false,
-  "score": 2,
-  "topic": "rationality",
-  "author": "CassSunstein",
-  "via": "Noahpinion",
-  "text": "Animals Matter - coming in exactly one month. @StephenESachs @kateesackhoff amazon.com/Animals-Matter… Posted Dec 19, 2026 at 4:07PM",
-  "why": "Pure book announcement/promo without substantive ideas in the tweet."
- },
- {
-  "rank": 43,
-  "kept": false,
-  "score": 1,
-  "topic": "contemplative",
-  "author": "a5ayy1d",
-  "via": "Noahpinion",
-  "text": "Let’s get her home!!!! 🏡 Posted Dec 19, 2026 at 8:13PM",
-  "why": "Unrelated to your core interests."
- },
- {
-  "rank": 44,
-  "kept": false,
   "score": 1,
   "topic": "rationality",
-  "author": "emeriticus",
+  "author": "ajlamesa",
   "via": "Noahpinion",
-  "text": "He completely lost his composure. This is so pathetic. The vice president of the United States, voice shaking, demands a heckler come on sta",
-  "why": "Pure political culture-war dunking, which is on your anti-taste list."
- },
- {
-  "rank": 45,
-  "kept": false,
-  "score": 1,
-  "topic": "rationality",
-  "author": "nickshirleyy",
-  "via": "tobi",
-  "text": "🚨 Canada has now taken down the webpage I used to find the information for this video. Canada what do you have to hide? Posted Dec 19, 2026 ",
-  "why": "Political rage-bait and video-only content, hitting two anti-taste categories."
- },
- {
-  "rank": 46,
-  "kept": false,
-  "score": 1,
-  "topic": "ai-engineering",
-  "author": "dexhorthy",
-  "via": null,
-  "text": "full episode: youtu.be/u5QP7pgu1QY Posted Dec 19, 2026 at 7:00PM",
-  "why": "Bare video link with no context or substance provided."
- },
- {
-  "rank": 47,
-  "kept": false,
-  "score": 1,
-  "topic": "ai-engineering",
-  "author": "dexhorthy",
-  "via": null,
-  "text": "join the next livestream at lu.ma/baml Posted Dec 19, 2026 at 7:00PM",
-  "why": "Bare event link with no context."
- },
- {
-  "rank": 48,
-  "kept": false,
-  "score": 1,
-  "topic": "builders-craft",
-  "author": "swyx",
-  "via": null,
-  "text": "bow.show Posted Dec 19, 2026 at 5:13PM",
-  "why": "Bare link with no context."
+  "text": "Online leftists who minimize America's exceptionally violent and disorderly transit systems don't seem to care about the well-being of the b",
+  "why": "Political culture-war commentary."
  }
 ]
