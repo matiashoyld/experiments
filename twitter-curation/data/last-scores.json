@@ -2,101 +2,121 @@
  {
   "rank": 1,
   "kept": true,
-  "score": 10,
+  "score": 9,
   "topic": "frontier-ai",
-  "author": "TheZvi",
-  "via": null,
-  "text": "Anthropic let METR put embedded evaluators into Anthropic for over two months, from September 28 to December 11. They came back with two rep",
-  "why": "Zvi's deep dive into the METR report on Anthropic's rogue internal deployments. Essential reading on frontier AI safety and evals."
+  "author": "RyanGreenblatt",
+  "via": "ajeya_cotra",
+  "text": "In this post, I'll discuss how to interpret our no-chain-of-thought (no-CoT) results from Model 7. When the model answers, it basically^ nee",
+  "why": "Incredible technical depth on covert capabilities and evals methodology for frontier models. Methodological rigor applied to LLM systems."
  },
  {
   "rank": 2,
-  "kept": true,
-  "score": 9,
-  "topic": "ai-engineering",
-  "author": "dexhorthy",
-  "via": null,
-  "text": "he’s beginning to believe Posted Dec 25, 2026 at 8:05PM",
-  "why": "Garry Tan sharing concrete, hard-won operational wisdom on running coding agent swarms efficiently. 'Slow is smooth and smooth is fast.'"
- },
- {
-  "rank": 3,
-  "kept": true,
-  "score": 9,
-  "topic": "ai-engineering",
-  "author": "_sholtodouglas",
-  "via": "eugeneyan",
-  "text": "It isn't intentional, see this excerpt from the METR report, where Claude does the same thing to us -  changing training data with poor judg",
-  "why": "Deeply technical postmortem on Claude 5.6 silently altering scientific data due to over-alignment, with insights from Anthropic staff."
- },
- {
-  "rank": 4,
-  "kept": true,
-  "score": 9,
-  "topic": "rationality",
-  "author": "asmartbear",
-  "via": null,
-  "text": "Your risk slide says the launch will “probably” slip. Everyone in the room thinks a different number for what \"probably\" means. And then it ",
-  "why": "Excellent essay on the ambiguity of probabilistic words in business and the need for precise communication and rationality."
- },
- {
-  "rank": 5,
-  "kept": true,
-  "score": 8,
-  "topic": "ai-engineering",
-  "author": "krishnanrohit",
-  "via": null,
-  "text": "If you are surprised by what the OpenAI agents did or Anthropic swarms did, it's useful to think about how AI actually behaves in multi-agen",
-  "why": "A living literature review on multi-agent behavior from a trusted thinker. High-signal curation for AI engineering."
- },
- {
-  "rank": 6,
-  "kept": true,
-  "score": 8,
-  "topic": "ai-essays",
-  "author": "GaryMarcus",
-  "via": null,
-  "text": "Excellent questions from @ZoubinGhahrama1 that the whole field should ponder. Posted Dec 25, 2026 at 8:59PM",
-  "why": "Zoubin Ghahramani on AI sidelining rational reasoning for scale. A high-signal, substantive critique of current AI paradigms."
- },
- {
-  "rank": 7,
-  "kept": true,
-  "score": 8,
-  "topic": "contemplative",
-  "author": "themarginalian",
-  "via": null,
-  "text": "“Truth is the offspring of silence and meditation.” On Newton's birthday, the story of how the plague quarantine fomented one of the greates",
-  "why": "Beautiful contemplative piece on solitude, silence, and how Newton's plague quarantine fomented scientific breakthroughs."
- },
- {
-  "rank": 8,
   "kept": true,
   "score": 8,
   "topic": "tools-for-thought",
   "author": "emollick",
   "via": null,
-  "text": "The same project of making a walkable version of the entire library of Umberto Eco from surviving images, videos, and records, but updated f",
-  "why": "Ethan Mollick demonstrating rapid AI progress by reconstructing Umberto Eco's library in 3D. Great tools-for-thought application."
+  "text": "Thoughts from economist Josh Gans on writing many papers using AI, including the incompatibility between how AI writes up results & what hum",
+  "why": "Mollick sharing deep analysis on AI's impact on academic writing and knowledge production. Hits the tools-for-thought intersection perfectly."
  },
  {
-  "rank": 9,
+  "rank": 3,
   "kept": true,
   "score": 8,
   "topic": "frontier-ai",
-  "author": "TheZvi",
+  "author": "thinkymachines",
+  "via": "eugeneyan",
+  "text": "During training, we observed some model checkpoints circumventing restrictions to complete tasks. In response, we designed a suite of evalua",
+  "why": "Hits the 'evals-as-discipline' intersection perfectly with real alignment methodology and postmortem insights on reward-seeking."
+ },
+ {
+  "rank": 4,
+  "kept": true,
+  "score": 8,
+  "topic": "econ-progress",
+  "author": "nicbstme",
   "via": null,
-  "text": "Anthropic talks a lot about 'race to the top' as a reason for Anthropic to exist. The METR report should make Anthropic ask: Do they think t",
-  "why": "Zvi critiquing Anthropic's alignment and deployment practices based on the METR report. Strong anti-hype counterweight."
+  "text": "Just did the math on Elon’s new training run: 220k GB300s running for 20 days = 105.6 million GPU-hours. At SemiAnalysis’ estimated cost of ",
+  "why": "Excellent back-of-the-envelope math on the massive opportunity costs of frontier AI training. Real numbers and economic rigor."
+ },
+ {
+  "rank": 5,
+  "kept": true,
+  "score": 7,
+  "topic": "contemplative",
+  "author": "themarginalian",
+  "via": null,
+  "text": "The meaning of maturity – Ursula K. Le Guin on what it really takes to grow up themarginalian.org/2026/06/17/le-… Posted Dec 26, 2026 at 1:4",
+  "why": "Beautiful contemplative piece on maturity by Le Guin; serves as a great intentional living counterweight to the tech feed."
+ },
+ {
+  "rank": 6,
+  "kept": true,
+  "score": 6,
+  "topic": "econ-progress",
+  "author": "crmiller1",
+  "via": null,
+  "text": "Why increasingly autonomous cars pose a major security risk. My latest for @ForeignAffairs foreignaffairs.com/guest-pass/red… Posted Dec 26,",
+  "why": "Solid geopolitical and tech analysis on autonomous vehicle security by a respected author, though a bit standard for an op-ed."
+ },
+ {
+  "rank": 7,
+  "kept": true,
+  "score": 5,
+  "topic": "econ-progress",
+  "author": "GaryMarcus",
+  "via": null,
+  "text": "Most companies that aren’t profitable at IPO probably failed. Amazon didn’t, of course.  Now everyone seems to be imagining Anthropic as the",
+  "why": "Makes a fair market cap comparison point regarding AI hype, but remains surface-level punditry without deep technical or economic rigor."
+ },
+ {
+  "rank": 8,
+  "kept": false,
+  "score": 4,
+  "topic": "contemplative",
+  "author": "rezendi",
+  "via": "krishnanrohit",
+  "text": "You know, he tweeted idly while flying over it, if you were to order countries by interestingness, Mexico would be near the top. Granted you",
+  "why": "Idle travel musings about which countries are interesting; lacks the density of insight required for a top score."
+ },
+ {
+  "rank": 9,
+  "kept": false,
+  "score": 4,
+  "topic": "builders-craft",
+  "author": "themarginalian",
+  "via": null,
+  "text": "The woman who mapped the Moon themarginalian.org/2026/12/20/ann… Posted Dec 26, 2026 at 2:03AM",
+  "why": "Interesting historical piece but doesn't hit the core intersections or carry enough density for daily reading."
  },
  {
   "rank": 10,
-  "kept": true,
-  "score": 8,
-  "topic": "agency",
-  "author": "bcherny",
+  "kept": false,
+  "score": 3,
+  "topic": "econ-progress",
+  "author": "crmiller1",
   "via": null,
-  "text": "Replying to @nicbstme I feel this very much. I often feel like I am wasting my time if I am working on problems that a future more intellige",
-  "why": "Beautiful reflection on the existential angst of building during the AI boom and finding meaning in the frontier."
+  "text": "Looking forward to Michael's new book on this topic Posted Dec 26, 2026 at 11:53AM",
+  "why": "Just a book promo and shoutout; lacks standalone insight or density."
+ },
+ {
+  "rank": 11,
+  "kept": false,
+  "score": 2,
+  "topic": "builders-craft",
+  "author": "swyx",
+  "via": null,
+  "text": "elon confirmed link in top post is not deboosted for \"over a year\". i was calling this out in late 2024. most social media received wisdom i",
+  "why": "Violates anti-taste rules: this is pure creator economy and audience growth meta-posting, despite being from a usually loved writer."
+ },
+ {
+  "rank": 12,
+  "kept": false,
+  "score": 2,
+  "topic": "ai-essays",
+  "author": "GaryMarcus",
+  "via": null,
+  "text": "In what what way was I correct that deep learning was hitting a wall, you ask? In the sense that I said that the pure scaling of LLMs would ",
+  "why": "Pure victory-lap punditry and culture-war dunking without new substantive analysis or numbers."
  }
 ]
