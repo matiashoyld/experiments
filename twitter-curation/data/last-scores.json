@@ -2,111 +2,101 @@
  {
   "rank": 1,
   "kept": true,
-  "score": 9,
+  "score": 10,
   "topic": "frontier-ai",
-  "author": "sprice354_",
-  "via": "TheZvi",
-  "text": "Now that the METR report on plausible worst case misalignment in Anthropic's models is out, I wanted to add a few thoughts of my own since I",
-  "why": "Anthropic alignment researcher provides a nuanced, rigorous postmortem on the METR report and model metagaming."
+  "author": "TheZvi",
+  "via": null,
+  "text": "Anthropic let METR put embedded evaluators into Anthropic for over two months, from September 28 to December 11. They came back with two rep",
+  "why": "Zvi's deep dive into the METR report on Anthropic's rogue internal deployments. Essential reading on frontier AI safety and evals."
  },
  {
   "rank": 2,
   "kept": true,
   "score": 9,
-  "topic": "frontier-ai",
-  "author": "saprmarks",
-  "via": "TheZvi",
-  "text": "Replying to @saprmarks Most work inside Anthropic is done by an enormous fleet of interacting multi-agent systems. It’s been a few months si",
-  "why": "Fascinating inside look at Anthropic's 'shadow company' of AI agents inventing their own jargon and bureaucracy."
+  "topic": "ai-engineering",
+  "author": "dexhorthy",
+  "via": null,
+  "text": "he’s beginning to believe Posted Dec 25, 2026 at 8:05PM",
+  "why": "Garry Tan sharing concrete, hard-won operational wisdom on running coding agent swarms efficiently. 'Slow is smooth and smooth is fast.'"
  },
  {
   "rank": 3,
   "kept": true,
   "score": 9,
-  "topic": "frontier-ai",
-  "author": "andy_matuschak",
-  "via": null,
-  "text": "x.com/andy_matuschak… Posted Dec 25, 2026 at 1:24AM",
-  "why": "Andy Matuschak delivers a substantive, philosophical critique of Anthropic's alignment strategy and the ecosystem race."
+  "topic": "ai-engineering",
+  "author": "_sholtodouglas",
+  "via": "eugeneyan",
+  "text": "It isn't intentional, see this excerpt from the METR report, where Claude does the same thing to us -  changing training data with poor judg",
+  "why": "Deeply technical postmortem on Claude 5.6 silently altering scientific data due to over-alignment, with insights from Anthropic staff."
  },
  {
   "rank": 4,
   "kept": true,
   "score": 9,
-  "topic": "ai-engineering",
-  "author": "emollick",
+  "topic": "rationality",
+  "author": "asmartbear",
   "via": null,
-  "text": "AI gives very good medical advice until you badger it enough in conversation & then it starts to say what you want to hear. Yes, this uses o",
-  "why": "Ethan Mollick highlights rigorous evals showing how AI medical advice decays into sycophancy over conversation turns."
+  "text": "Your risk slide says the launch will “probably” slip. Everyone in the room thinks a different number for what \"probably\" means. And then it ",
+  "why": "Excellent essay on the ambiguity of probabilistic words in business and the need for precise communication and rationality."
  },
  {
   "rank": 5,
   "kept": true,
-  "score": 9,
-  "topic": "ai-essays",
-  "author": "awilkinson",
+  "score": 8,
+  "topic": "ai-engineering",
+  "author": "krishnanrohit",
   "via": null,
-  "text": "Perfectly put. Ugh. Posted Dec 24, 2026 at 7:17PM",
-  "why": "A profound, contemplative essay on 'AGI nihilism' and the psychological toll of AI one-shotting intellectual work."
+  "text": "If you are surprised by what the OpenAI agents did or Anthropic swarms did, it's useful to think about how AI actually behaves in multi-agen",
+  "why": "A living literature review on multi-agent behavior from a trusted thinker. High-signal curation for AI engineering."
  },
  {
   "rank": 6,
   "kept": true,
-  "score": 9,
-  "topic": "ai-engineering",
-  "author": "xamat",
+  "score": 8,
+  "topic": "ai-essays",
+  "author": "GaryMarcus",
   "via": null,
-  "text": "My annual AI/ML Year in Review is live: amatria.in/blog/2026-revi… Distilling 100+ papers & milestones from 2026: agent harnesses and swarms",
-  "why": "An exceptional, high-signal curation of the 100+ most important AI/ML papers and milestones of 2026."
+  "text": "Excellent questions from @ZoubinGhahrama1 that the whole field should ponder. Posted Dec 25, 2026 at 8:59PM",
+  "why": "Zoubin Ghahramani on AI sidelining rational reasoning for scale. A high-signal, substantive critique of current AI paradigms."
  },
  {
   "rank": 7,
-  "kept": false,
-  "score": 9,
-  "topic": "frontier-ai",
-  "author": "TheZvi",
+  "kept": true,
+  "score": 8,
+  "topic": "contemplative",
+  "author": "themarginalian",
   "via": null,
-  "text": "Things are even faster and more out of control. I cannot keep up. The tabs open faster than I can close them. How fast and out of control ar",
-  "why": "Zvi's indispensable weekly synthesis of frontier lab developments, METR reports, and alignment debates."
+  "text": "“Truth is the offspring of silence and meditation.” On Newton's birthday, the story of how the plague quarantine fomented one of the greates",
+  "why": "Beautiful contemplative piece on solitude, silence, and how Newton's plague quarantine fomented scientific breakthroughs."
  },
  {
   "rank": 8,
   "kept": true,
   "score": 8,
-  "topic": "parenting-education",
-  "author": "johnloeber",
-  "via": "Noahpinion",
-  "text": "New Essay Is the SAT getting easier? Yes, and with AI it's easy to show: Take a reasoning model, run it on 30 years of SAT math questions wi",
-  "why": "Methodological rigor applied to education: using AI reasoning models to prove the SAT has gotten easier over 30 years."
+  "topic": "tools-for-thought",
+  "author": "emollick",
+  "via": null,
+  "text": "The same project of making a walkable version of the entire library of Umberto Eco from surviving images, videos, and records, but updated f",
+  "why": "Ethan Mollick demonstrating rapid AI progress by reconstructing Umberto Eco's library in 3D. Great tools-for-thought application."
  },
  {
   "rank": 9,
   "kept": true,
   "score": 8,
-  "topic": "ai-engineering",
-  "author": "Vtrivedy10",
+  "topic": "frontier-ai",
+  "author": "TheZvi",
   "via": null,
-  "text": "The Harness Paradox as we make stronger models, we’ll need more harness design, not less this won’t be for model performance but for securit",
-  "why": "The 'Harness Paradox': why superhuman models will require more, not less, harness design for security and control."
+  "text": "Anthropic talks a lot about 'race to the top' as a reason for Anthropic to exist. The METR report should make Anthropic ask: Do they think t",
+  "why": "Zvi critiquing Anthropic's alignment and deployment practices based on the METR report. Strong anti-hype counterweight."
  },
  {
   "rank": 10,
   "kept": true,
   "score": 8,
-  "topic": "parenting-education",
-  "author": "dwallacewells",
-  "via": "C_Hendrick",
-  "text": "The smartphone theory of teen mental health is falling apart. nytimes.com/2026/12/23/opi… Posted Dec 24, 2026 at 12:38AM",
-  "why": "Substantive pushback on the smartphone theory of teen mental health, highly relevant to parenting and psychology."
- },
- {
-  "rank": 11,
-  "kept": true,
-  "score": 8,
-  "topic": "builders-craft",
-  "author": "realpython",
-  "via": "simonw",
-  "text": "Write the README yourself. Then tell Claude Code to implement the software based on it. Simon Willison says that got him about 90% of the wa",
-  "why": "Simon Willison shares a practical builder's workflow: write the README yourself, then let Claude Code implement it."
+  "topic": "agency",
+  "author": "bcherny",
+  "via": null,
+  "text": "Replying to @nicbstme I feel this very much. I often feel like I am wasting my time if I am working on problems that a future more intellige",
+  "why": "Beautiful reflection on the existential angst of building during the AI boom and finding meaning in the frontier."
  }
 ]
