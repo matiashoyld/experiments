@@ -3,870 +3,820 @@
   "rank": 1,
   "kept": true,
   "score": 9,
-  "topic": "econ-progress",
-  "author": "YannickBuccella",
-  "via": "Noahpinion",
-  "text": "Nobody found \"the cure\" because there is no \"the\". Cancer is more than 200 separate diseases, they have to be beaten one at a time. We have ",
-  "why": "A powerful, data-backed defense of scientific progress and a necessary counterweight to cynical doomerism."
+  "topic": "tools-for-thought",
+  "author": "geoffreylitt",
+  "via": null,
+  "text": "Replying to @geoffreylitt Btw, the more I think about it, “cognitive debt” - aka letting understanding lag behind building. - is such a love",
+  "why": "Brilliant mental model on 'cognitive debt' when building with AI."
  },
  {
   "rank": 2,
   "kept": true,
   "score": 9,
-  "topic": "parenting-education",
-  "author": "gtmom",
-  "via": "ByrneHobart",
-  "text": "More to come but, for now, please enjoy this banger of an education research audit finding: \"Revolutionizing education: Artificial intellige",
-  "why": "Brilliant methodological takedown of a highly cited AI education paper exposing fabricated data."
+  "topic": "tools-for-thought",
+  "author": "geoffreylitt",
+  "via": null,
+  "text": "My 2027 AI prediction: human understanding will increasingly become the bottleneck on all kinds of work. It’s not obvious this would be the ",
+  "why": "Incredible essay on human understanding becoming the bottleneck in AI."
  },
  {
   "rank": 3,
   "kept": true,
   "score": 9,
   "topic": "ai-engineering",
-  "author": "yazinsai",
-  "via": "swyx",
-  "text": "day 6 from @swyx 's essays: test models on your own prompts. public leaderboards rarely match your actual day job... keep a small stack of p",
-  "why": "Essential, pragmatic advice on LLM evals: build personal test sets instead of trusting public leaderboards."
+  "author": "Vtrivedy10",
+  "via": null,
+  "text": "in Evals & Benchmarks I still strongly push that the best measurement granularity for most teams is the single/few task level the issue with",
+  "why": "Deep, rigorous methodological take on LLM evals at the task level."
  },
  {
   "rank": 4,
   "kept": true,
   "score": 9,
   "topic": "ai-engineering",
-  "author": "bensicard",
-  "via": "sh_reya",
-  "text": "If you are letting an agent query your database, you should put the limits in the database role. Agents do not always follow instructions in",
-  "why": "Highly practical, specific engineering advice for safely giving AI agents database access."
+  "author": "swyx",
+  "via": null,
+  "text": "come for the TLDR of @coding_career and @AIE , stay for the stories of how I built enough career luck to fumble >$300M in career lifetime va",
+  "why": "Swyx synthesizing the state of AI engineering bottlenecks."
  },
  {
   "rank": 5,
   "kept": true,
   "score": 9,
-  "topic": "ai-engineering",
-  "author": "pauliusztin_",
-  "via": "sh_reya",
-  "text": "Don't go into 2027 without knowing how to automate your AI eval workflow. Here's a 60-second explainer: Let's say you've built an AI writing",
-  "why": "Exceptional, rigorous methodology for building failure taxonomies and automating AI evals."
+  "topic": "ai-essays",
+  "author": "dwarkesh_sp",
+  "via": null,
+  "text": "It's actually wild that LLMs work as well as they do, given that all their learning and training has happened in simulation. Suppose you gav",
+  "why": "Dwarkesh with a deep essay on AI learning science and real-world experience."
  },
  {
   "rank": 6,
   "kept": true,
-  "score": 8,
-  "topic": "ai-essays",
-  "author": "jhuber",
-  "via": "swyx",
-  "text": "'Tis the season for 'Best of' lists, so ... here are my top 10 podcasts of 2026, if you ~like the things I like. :) Four areas I spend the m",
-  "why": "Excellent high-signal curation of AI podcasts with specific, substantive takeaways on frontier labs and compute."
+  "score": 9,
+  "topic": "frontier-ai",
+  "author": "TheZvi",
+  "via": null,
+  "text": "Last week Anthropic published two technical reports on alignment: One overviewing training methods as of December 2026 , and one describing ",
+  "why": "Zvi doing a deep dive on Anthropic's alignment evals and data filtering."
  },
  {
   "rank": 7,
   "kept": true,
   "score": 8,
-  "topic": "frontier-ai",
-  "author": "nicbstme",
+  "topic": "ai-engineering",
+  "author": "sh_reya",
   "via": null,
-  "text": "No boring days in the singularity! For almost 60 years, mathematicians have suspected that seemingly unrelated things like prime numbers and",
-  "why": "Fascinating speculation on AI agents industrializing mathematical discovery and solving grand unified theories."
+  "text": "The power of telling your agents to run EXPLAIN ANALYZE in a loop Been thinking about how we need EXPLAIN utils for humans and different (wa",
+  "why": "Fascinating applied AI engineering: agents running EXPLAIN ANALYZE."
  },
  {
   "rank": 8,
-  "kept": false,
+  "kept": true,
   "score": 8,
-  "topic": "ai-engineering",
-  "author": "kwindla",
-  "via": "swyx",
-  "text": "I always really enjoy talking to @swyx and @vibhusapra about what's happening in AI and what we're all working on (and music, and food, and ",
-  "why": "High-signal discussion on the shift toward real-time, interactive AI systems and voice agents."
+  "topic": "tools-for-thought",
+  "author": "andy_matuschak",
+  "via": null,
+  "text": "Thread of tangible reading/sensemaking augmentation experiments Posted Dec 30, 2026 at 11:19PM",
+  "why": "Andy Matuschak on sensemaking augmentation is an instant save."
  },
  {
   "rank": 9,
   "kept": true,
   "score": 8,
-  "topic": "tools-for-thought",
-  "author": "nicbstme",
+  "topic": "contemplative",
+  "author": "themarginalian",
   "via": null,
-  "text": "Dozens of people have reached out to tell me how much they love sending articles to their Kindle and read their own custom journal ☺️ Posted",
-  "why": "Excellent applied AI engineering for personal knowledge management and intentional reading."
+  "text": "The Five Invitations – what thousands of people's deathbed reflections reveal about the building blocks of a meaningful life themarginalian.",
+  "why": "High-signal contemplative piece on intentional living and death."
  },
  {
   "rank": 10,
   "kept": true,
   "score": 8,
-  "topic": "frontier-ai",
-  "author": "hlntnr",
-  "via": "DKokotajlo",
-  "text": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the",
-  "why": "Serious analysis of the implications of a potential major model weight exfiltration at Google."
+  "topic": "ai-engineering",
+  "author": "willdepue",
+  "via": "jxnlco",
+  "text": "announcement: i'm launching a $100,000 grant for amateur astronomy research: claudestronomy.com over the past few weeks, @joshuawolk @LukeFa",
+  "why": "Incredible applied AI use-case finding a dwarf planet."
  },
  {
   "rank": 11,
-  "kept": true,
+  "kept": false,
   "score": 8,
-  "topic": "econ-progress",
-  "author": "sapinker",
-  "via": "jasoncrawford",
-  "text": "Replying to @sapinker Another comment: Those close-knit, spiritual, community-minded, socially supportive, personal, familial, spiritual com",
-  "why": "A sharp, historically grounded counter-narrative to the romanticization of traditional close-knit communities."
+  "topic": "contemplative",
+  "author": "themarginalian",
+  "via": null,
+  "text": "C.S. Lewis on how to structure the days of a creative life and train the imagination for receptivity themarginalian.org/2026/12/30/c-s… Post",
+  "why": "C.S. Lewis on structuring a creative life; perfect intentional living piece."
  },
  {
   "rank": 12,
   "kept": false,
   "score": 8,
-  "topic": "frontier-ai",
-  "author": "emollick",
-  "via": null,
-  "text": "It is really interesting to consider the gap between what the rest of Microsoft is publicly saying about the future of AI and these 15 predi",
-  "why": "Highlights a critical divergence in messaging between Microsoft and its AI leadership regarding superintelligence timelines."
+  "topic": "ai-essays",
+  "author": "PratapRanade",
+  "via": "packyM",
+  "text": "Intelligence is compression: look at messy data and find the simple pattern that explains it. F=ma. Maxwell’s equations. General Relativity ",
+  "why": "Fascinating essay on AI's impact on mathematics and Platonic space."
  },
  {
   "rank": 13,
   "kept": false,
   "score": 8,
-  "topic": "ai-engineering",
-  "author": "swyx",
+  "topic": "builders-craft",
+  "author": "asmartbear",
   "via": null,
-  "text": "assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence input-blocking compacting is an antipattern and ",
-  "why": "Strong, opinionated architectural take on what constitutes AGI and the flaws in current interaction models."
+  "text": "As the manager of a Product organization, you're not simply a “manager” but rather an “organization designer,” choreographing excellence acr",
+  "why": "Classic builder/operator wisdom from a calm company founder."
  },
  {
   "rank": 14,
   "kept": false,
   "score": 8,
-  "topic": "frontier-ai",
-  "author": "GaryMarcus",
+  "topic": "contemplative",
+  "author": "themarginalian",
   "via": null,
-  "text": "”I think that it can just be correct to work on AI capabilities even if you think AI is likely to kill everyone.\" another dude from Anthropi",
-  "why": "Chilling insight into the internal culture and extreme beliefs held by some frontier AI safety researchers."
+  "text": "If you missed them, 20 favorite books from 20 years of The Marginalian (an impossibly hard winnowing) themarginalian.org/2026/10/24/20-… Pos",
+  "why": "Great curation of books from a beloved contemplative source."
  },
  {
   "rank": 15,
   "kept": false,
   "score": 8,
   "topic": "ai-engineering",
-  "author": "simonw",
+  "author": "nicbstme",
   "via": null,
-  "text": "I published a retrospective on my Datasette Advent calendar video project, including some notes on using GPT-6.3 Astra and Claude Opus 5.6 f",
-  "why": "Simon Willison detailing practical, applied AI engineering workflows for video editing."
+  "text": "Another massive slice of humble pie from the bitter lesson of agent engineering: fast computer use. All these days spent optimizing connecto",
+  "why": "Excellent postmortem on the bitter lesson of agent engineering."
  },
  {
   "rank": 16,
   "kept": false,
-  "score": 8,
-  "topic": "contemplative",
-  "author": "themarginalian",
-  "via": null,
-  "text": "\"The most regretful people on earth are those who felt the call to creative work, who felt their own creative power restive and uprising, an",
-  "why": "A beautiful, resonant quote on the necessity of making time for creative work and intentional living."
+  "score": 7,
+  "topic": "ai-engineering",
+  "author": "pamelafox",
+  "via": "swyx",
+  "text": "Great interview of @swyx by @GergelyOrosz : newsletter.pragmaticengineer.com/p/creating-you… Swyx points out that many huge names in AI eng ",
+  "why": "Swyx on why frontend engineers excel at AI engineering."
  },
  {
   "rank": 17,
   "kept": false,
-  "score": 8,
-  "topic": "builders-craft",
-  "author": "whoiskatrin",
-  "via": "swyx",
-  "text": "i come back to this a few times a year. it’s remarkably easy to forget how much influence you have over your own luck actually swyx.io/luck ",
-  "why": "A timeless, high-signal essay from Swyx on engineering serendipity and intentional living."
+  "score": 7,
+  "topic": "ai-essays",
+  "author": "swyx",
+  "via": null,
+  "text": "guys, Pangram has a shockingly high false positive rate. They're advertising sentence level detection!??! do you know how much entropy you n",
+  "why": "Swyx pushing back on AI writing detection snake oil."
  },
  {
   "rank": 18,
   "kept": false,
-  "score": 8,
-  "topic": "econ-progress",
-  "author": "gaganbiyani",
-  "via": "naval",
-  "text": "I stayed in Havana, Cuba for 1 month in 2017. To this day I've never visited a more depressing place, including refugee camps in Sri Lanka o",
-  "why": "A vivid, sobering reflection on how the absence of economic freedom and property rights stifles human potential."
+  "score": 7,
+  "topic": "contemplative",
+  "author": "themarginalian",
+  "via": null,
+  "text": "New Year's Eve – astronomer and poet Rebecca Elson's spare, stunning meditation on the mystery of being themarginalian.org/2026/12/30/new… P",
+  "why": "High-signal contemplative meditation for the new year."
  },
  {
   "rank": 19,
   "kept": false,
-  "score": 8,
-  "topic": "contemplative",
-  "author": "simonsarris",
+  "score": 7,
+  "topic": "ai-engineering",
+  "author": "Vtrivedy10",
   "via": null,
-  "text": "I love technology. But I think of it as being pro \"careful technology\". I hate carelessness in everything: in manners, in art, in technology",
-  "why": "A thoughtful philosophical take on \"careful technology\" and intentionality in how we adopt tools."
+  "text": "Persistent Agents + Swarm MCP tool customized just-in-time with Extensions (Python files) agents should spawn multi-agent systems as computa",
+  "why": "Good technical depth on multi-agent systems and MCP."
  },
  {
   "rank": 20,
   "kept": false,
-  "score": 8,
-  "topic": "ai-engineering",
-  "author": "emollick",
-  "via": null,
-  "text": "I guess AI also solved number theory today but the ape thing is still a bigger deal. I have now formalized it in Lean with Claude. The full ",
-  "why": "Fascinating use of Claude to write 1,000+ lines of Lean to formally verify a physics problem."
+  "score": 7,
+  "topic": "frontier-ai",
+  "author": "DarioAmodei",
+  "via": "eugeneyan",
+  "text": "Anthropic is making security its top priority in the new year—we’ve been reallocating some of our best capabilities staff to security over t",
+  "why": "Dario Amodei on Anthropic's security priorities."
  },
  {
   "rank": 21,
   "kept": false,
-  "score": 8,
-  "topic": "rationality",
-  "author": "FioraStarlight",
-  "via": "TheZvi",
-  "text": "Replying to @raelifin Tried to articulate earlier and then deleted since I wasn't very clear. Trying again... So, as Janus said earlier, the",
-  "why": "Deep, nuanced rationality-sphere theorizing on \"cooperative alignment\" versus forcing obedience in models."
+  "score": 7,
+  "topic": "econ-progress",
+  "author": "Lihong062",
+  "via": "naval",
+  "text": "How much UBI do you have to pay a 25-year-old Napoleon to get him to fuck off and play pickleball? Almost all the discourse revolves around ",
+  "why": "Provocative economic/philosophical take on UBI and human ambition."
  },
  {
   "rank": 22,
   "kept": false,
-  "score": 8,
-  "topic": "contemplative",
-  "author": "themarginalian",
-  "via": null,
-  "text": "The bird in the heart, the sea in the soul, and how to be more alive – the best of The Marginalian this year, in one place: themarginalian.o",
-  "why": "A high-signal, curated roundup of the year's best contemplative essays from a favorite source."
+  "score": 7,
+  "topic": "ai-engineering",
+  "author": "deepakpathak",
+  "via": "thesephist",
+  "text": "We asked an LLM to edit the latents of a generative model while it generates. Introducing Latent Space Programming. Change the physics of a ",
+  "why": "Fascinating new AI engineering technique editing latents."
  },
  {
   "rank": 23,
   "kept": false,
   "score": 7,
-  "topic": "parenting-education",
-  "author": "edulorechris",
-  "via": "C_Hendrick",
-  "text": "Most teachers familiar with Barak Rosenshine know his ten principles of instruction. Far fewer know the story of the man behind them. I spen",
-  "why": "Deep dive into the history and research behind a foundational figure in learning science and instruction."
+  "topic": "frontier-ai",
+  "author": "DratchCap",
+  "via": "WillManidis",
+  "text": "Since we’re all doing provocative 2027 predictions, here’s mine: investors become intimately familiar with what it means to be a Public Bene",
+  "why": "Interesting intersection of corporate structure, AGI, and economics."
  },
  {
   "rank": 24,
   "kept": false,
   "score": 7,
-  "topic": "builders-craft",
-  "author": "will_mannon",
-  "via": "anuatluru",
-  "text": "This is a great take on writing online in 2026 / 2027. “Write the thing only you can write” based on your participatory experience. Meanwhil",
-  "why": "Insightful reflection on the future of online writing and human experience in an AI-saturated world."
+  "topic": "frontier-ai",
+  "author": "TheZvi",
+  "via": null,
+  "text": "One might want to consider creating an internal model without any inheritance step, for use as a grader... Posted Dec 30, 2026 at 9:22PM",
+  "why": "Zvi on the neuroses of constitutional AI graders."
  },
  {
   "rank": 25,
   "kept": false,
   "score": 7,
-  "topic": "tools-for-thought",
-  "author": "xhfloz",
-  "via": "thesephist",
-  "text": "Also have a feature to quickly pull Apple Notes directly into the canvas Some principles of DEN: 1. Everything is glanceable 2. Bird's eye v",
-  "why": "A neat new tool-for-thought for personal knowledge management and project tracking."
+  "topic": "ai-engineering",
+  "author": "iannuttall",
+  "via": "thorstenball",
+  "text": "I just took my Mac Mini offline and erased my entire Macbook. I have no local dev tools at all. My entire stack is basically @AmpCode : $100",
+  "why": "Good builder insight into the reality of agent-native software development."
  },
  {
   "rank": 26,
   "kept": false,
   "score": 7,
-  "topic": "contemplative",
-  "author": "themarginalian",
+  "topic": "ai-engineering",
+  "author": "nicbstme",
   "via": null,
-  "text": "Virginia Woolf on being ill as a portal to self-understanding themarginalian.org/2019/05/06/vir… Posted Dec 30, 2026 at 2:29AM",
-  "why": "Beautiful contemplative essay on illness and self-understanding from a trusted curator."
+  "text": "The world is not ready for robotics AGI Posted Dec 30, 2026 at 7:32PM",
+  "why": "Impressive technical feat in robotics and AI."
  },
  {
   "rank": 27,
   "kept": false,
   "score": 7,
   "topic": "contemplative",
-  "author": "themarginalian",
+  "author": "michaelpollan",
   "via": null,
-  "text": "A heron, a red leaf, and a hole in a blue star – poet Jane Kenyon on the art of letting go themarginalian.org/2025/08/29/jan… Posted Dec 30,",
-  "why": "A contemplative piece on the art of letting go, fitting his interest in intentional living."
+  "text": "What sets human consciousness apart from AI? - video | Science | The Guardian theguardian.com/science/video/… Posted Dec 30, 2026 at 7:06PM",
+  "why": "AI, consciousness, and philosophy intersection."
  },
  {
   "rank": 28,
   "kept": false,
   "score": 7,
-  "topic": "frontier-ai",
-  "author": "NateSilver538",
-  "via": "erikphoel",
-  "text": "This isn't about an overly candid statement. It's that none of the leading labs have taken substantive measures to promote human control or ",
-  "why": "Substantive critique of frontier labs' alignment plans and their lack of focus on human flourishing."
+  "topic": "ai-engineering",
+  "author": "exomoon0",
+  "via": "mitsuhiko",
+  "text": "Almost at 2000 plugins now! Pi Roam really seems like one of the first of a new kind of \"Liquid Software\" Agents being able to create custom",
+  "why": "Agents creating custom apps on the fly (Liquid Software)."
  },
  {
   "rank": 29,
   "kept": false,
   "score": 7,
-  "topic": "econ-progress",
-  "author": "kyleichan",
-  "via": "Noahpinion",
-  "text": "People keep citing Volkswagen’s 100,000 job cuts as a sign of what happens when you let Chinese cars in. But the real story is about VW losi",
-  "why": "Data-driven correction to a popular narrative about global trade and the auto industry."
+  "topic": "ai-engineering",
+  "author": "vishal_learner",
+  "via": "sh_reya",
+  "text": "An interactive HTML showing this trace (from query to final result, and how Quail sends files between its main program and the GPU program) ",
+  "why": "Evals-as-discipline applied to YouTube shorts."
  },
  {
   "rank": 30,
   "kept": false,
   "score": 7,
   "topic": "ai-engineering",
-  "author": "symbolicsoft",
-  "via": "GaryMarcus",
-  "text": "We've reverse engineered Claude's spyware, umber-finch, and created a fully interactive map of its 185 different spying capabilities. Naviga",
-  "why": "Technical deep dive into the telemetry and data collection practices of a frontier AI model."
+  "author": "every",
+  "via": null,
+  "text": "Your AI should get better every time you use it. Compound Engineering helps you turn what you learned on one task into instructions your age",
+  "why": "Good applied AI engineering concept (Compound Engineering)."
  },
  {
   "rank": 31,
   "kept": false,
   "score": 7,
   "topic": "ai-essays",
-  "author": "nicbstme",
+  "author": "danshipper",
   "via": null,
-  "text": "Wild 2027 AI prediction #1: the rise of fully autonomous SaaS companies where agents have one goal: grow the revenue. It spins up a swarm of",
-  "why": "Provocative and well-reasoned speculation on the future of autonomous agentic SaaS and inference arbitrage."
+  "text": "One year ago, I made a bunch of predictions for 2026 in AI. We graded what I got right and what I got wrong: 0:00 Introduction 1:32 Dan's ca",
+  "why": "Dan Shipper grading his AI predictions."
  },
  {
   "rank": 32,
   "kept": false,
   "score": 7,
-  "topic": "builders-craft",
-  "author": "asmartbear",
+  "topic": "contemplative",
+  "author": "themarginalian",
   "via": null,
-  "text": "Getting lots of signups used to mean that people want your product. In AI, it only means that you're in AI. I can name plenty of AI companie",
-  "why": "Pragmatic advice for AI founders on moving past hype-driven signups to actual retention."
+  "text": "Still the finest thing I've ever read about the art of growing older themarginalian.org/2015/09/03/gra… Posted Dec 30, 2026 at 12:42PM",
+  "why": "Beautiful contemplative piece on aging."
  },
  {
   "rank": 33,
   "kept": false,
-  "score": 7,
-  "topic": "contemplative",
-  "author": "themarginalian",
-  "via": null,
-  "text": "Ursula K. Le Guin on the meaning of life themarginalian.org/2026/12/28/le-… Posted Dec 29, 2026 at 7:58PM",
-  "why": "Classic contemplative wisdom from Le Guin on finding meaning."
+  "score": 6,
+  "topic": "builders-craft",
+  "author": "dannypostma",
+  "via": "asmartbear",
+  "text": "After five or six months focused on one group of customers, @dannypostma checked the data. They took the most sales time, and brought in 8% ",
+  "why": "Solid operator wisdom on customer revenue distribution."
  },
  {
   "rank": 34,
   "kept": false,
-  "score": 7,
-  "topic": "rationality",
-  "author": "TheZvi",
+  "score": 6,
+  "topic": "frontier-ai",
+  "author": "krishnanrohit",
   "via": null,
-  "text": "There will always be one day a month that is not about AI. Right? If you missed the Secular Solstice, it’s not the same on video but here is",
-  "why": "Zvi's eclectic roundup touching on rationality community norms, social rules, and AI's impact on reviews."
+  "text": "Excellent list of predictions. Posted Dec 31, 2026 at 6:40AM",
+  "why": "Mustafa Suleyman's 2027 predictions on frontier AI."
  },
  {
   "rank": 35,
   "kept": false,
-  "score": 7,
-  "topic": "ai-engineering",
-  "author": "krishnanrohit",
+  "score": 6,
+  "topic": "ai-essays",
+  "author": "Noahpinion",
   "via": null,
-  "text": "Yes it's bad etc etc but I want to know how they convinced Claude to write this code, I'd like to learn. Posted Dec 29, 2026 at 6:49PM",
-  "why": "Interesting technical intersection of AI security, telemetry, and model capabilities."
+  "text": "Right now, Americans are extremely resistant to the idea of using AI in writing. But I think it's foolish to ban a powerful new tool for hum",
+  "why": "Substantive take on developing new norms for AI writing."
  },
  {
   "rank": 36,
   "kept": false,
-  "score": 7,
-  "topic": "ai-essays",
-  "author": "Kasparov63",
-  "via": "GaryMarcus",
-  "text": "Reminds me of the exponential branching factor of chess moves. Incremental improvement was more than enough to defeat the best human chess p",
-  "why": "Kasparov drawing a compelling parallel between chess engines' brute force limits and current LLM scaling walls."
+  "score": 6,
+  "topic": "contemplative",
+  "author": "themarginalian",
+  "via": null,
+  "text": "Martian gargoyles and lunar fish – a Chilean artist's stunning modern embroideries for this world's first book envisioning life on other wor",
+  "why": "Beautiful contemplative art curation with a Chilean connection."
  },
  {
   "rank": 37,
   "kept": false,
-  "score": 7,
-  "topic": "frontier-ai",
-  "author": "krishnanrohit",
+  "score": 6,
+  "topic": "contemplative",
+  "author": "themarginalian",
   "via": null,
-  "text": "Although... x.com/AndrewCurran_/… Posted Dec 29, 2026 at 6:52PM",
-  "why": "Good analysis of the SEC filing nuances regarding the potential Google model weight theft."
+  "text": "The Tree and the River – a wordless love letter to how nature always wins themarginalian.org/2026/08/28/tre… Posted Dec 31, 2026 at 2:36AM",
+  "why": "Lovely contemplative piece on nature."
  },
  {
   "rank": 38,
   "kept": false,
-  "score": 7,
-  "topic": "contemplative",
-  "author": "themarginalian",
-  "via": null,
-  "text": "“You must unlearn the habit of being someone else or nothing at all, of imitating the voices of others and mistaking the faces of others for",
-  "why": "Deeply resonant contemplative piece on solitude and authenticity from Hermann Hesse."
+  "score": 6,
+  "topic": "ai-engineering",
+  "author": "xiuyu_l",
+  "via": "naval",
+  "text": "Introducing SPARTA, a frontier robot-use agent that runs on your desktop. lt writes code to control robots, matches GPT-6 Astra on RoboDojo ",
+  "why": "Impressive robotics agent, though slightly hype-y."
  },
  {
   "rank": 39,
   "kept": false,
-  "score": 7,
-  "topic": "ai-engineering",
-  "author": "sh_reya",
+  "score": 6,
+  "topic": "contemplative",
+  "author": "themarginalian",
   "via": null,
-  "text": "very nice -- \"domain-specific\" inference is going to get more and more popular and important Posted Dec 29, 2026 at 3:20PM",
-  "why": "Interesting new domain-specific model architecture for graph-level reasoning and relational tasks."
+  "text": "For an act of resistance to the tyranny of algorithms, try the Marginalian newsletter, which turned 20 this autumn — undistracted notes on t",
+  "why": "Great intentional living curation from The Marginalian."
  },
  {
   "rank": 40,
   "kept": false,
-  "score": 7,
-  "topic": "ai-essays",
-  "author": "emollick",
-  "via": null,
-  "text": "Less than four years later, I return to the most important question I ever asked an AI: how big does a gorilla need to be to throw a car int",
-  "why": "A fun, vivid demonstration of how far model capabilities (Opus 5.6) have come in generating complex code/visuals."
+  "score": 6,
+  "topic": "frontier-ai",
+  "author": "ketanrama",
+  "via": "sayashk",
+  "text": "Good stuff from @sayashk and @gabriel_weil . In my view, insurance and liability definitely can't substitute for robust administrative regul",
+  "why": "Pragmatic policy proposal for frontier AI liability."
  },
  {
   "rank": 41,
   "kept": false,
-  "score": 7,
+  "score": 6,
   "topic": "frontier-ai",
-  "author": "TheAutumnalFire",
-  "via": "WillManidis",
-  "text": "Was planning to write this long article about the politics of Thiel’s Antichrist. Was going to make it literary and twee, speak on Strobe Ta",
-  "why": "Deeply critical commentary on the disconnect between AI lab researchers and the public they impact."
+  "author": "sayashk",
+  "via": null,
+  "text": "A worrying trend from 2026 is the increasing polarization among AI experts. One of my goals for 2027 is to find common ground on policy , ev",
+  "why": "Duplicate of the liability insurance op-ed."
  },
  {
   "rank": 42,
   "kept": false,
-  "score": 7,
+  "score": 6,
   "topic": "ai-engineering",
-  "author": "JohnKutay",
-  "via": "sh_reya",
-  "text": "Replying to @nicbstme Yeah, if your application is small (data volume and concurrency requirements ) absolutely keep it simple with md / jso",
-  "why": "Practical AI engineering insight: models handle SQL just as naturally as markdown for persistence."
+  "author": "0xBrettj",
+  "via": "thorstenball",
+  "text": "Replying to @sheherenow_ Hah, I’ll do my best! I think Amp’s biggest strength right now is orbs. Every thread gets its own sandbox, so agent",
+  "why": "Interesting applied AI engineering for dev environments."
  },
  {
   "rank": 43,
   "kept": false,
-  "score": 7,
-  "topic": "econ-progress",
-  "author": "InvestInJapan",
-  "via": "Noahpinion",
-  "text": "Great write up!! @Noahpinion Posted Dec 29, 2026 at 10:50AM",
-  "why": "Interesting thesis on how traditional Japanese business practices might actually be an advantage in the AI era."
+  "score": 6,
+  "topic": "ai-essays",
+  "author": "sebkrier",
+  "via": "krishnanrohit",
+  "text": "\"I look forward to being more human and less of an animal struggling in the mud for basic survival.\" austinvernon.site/blog/aivision.… Poste",
+  "why": "Good essay on AI's impact on society and abundance."
  },
  {
   "rank": 44,
   "kept": false,
   "score": 6,
-  "topic": "frontier-ai",
-  "author": "Douthat60",
-  "via": "WillManidis",
-  "text": "There is no one in the A.I. space untouched by these kind of successionist expectations and we should prefer people who wrestle with them op",
-  "why": "Commentary on the culture and expectations at frontier AI labs, touching on alignment and leadership."
+  "topic": "contemplative",
+  "author": "themarginalian",
+  "via": null,
+  "text": "Gravity and Other Substances – a breathtaking visual poem about how to hold your happiness and how to bear your dreams themarginalian.org/20",
+  "why": "Beautiful contemplative visual poem."
  },
  {
   "rank": 45,
   "kept": false,
   "score": 6,
-  "topic": "parenting-education",
-  "author": "ramennnnoodle",
-  "via": "jxnlco",
-  "text": "I think I've mentioned it before but yeah when you get older, Chinese parents literally develop amnesia for all the bad shit they've done to",
-  "why": "A poignant reflection on parenting, trauma, and the psychology of parent-child relationships."
+  "topic": "builders-craft",
+  "author": "umangv_",
+  "via": "swyx",
+  "text": "Creating your luck in tech. I just read the accompanying post to this podcast episode of the @Pragmatic_Eng with @GergelyOrosz in conversati",
+  "why": "Good builder wisdom on learning in public."
  },
  {
   "rank": 46,
   "kept": false,
   "score": 6,
-  "topic": "builders-craft",
-  "author": "swyx",
-  "via": null,
-  "text": "i think the driving thesis of all \"new media\" outlets like @tbpn , @Pragmatic_Eng and @latentspace is simply the wildly revolutionary concep",
-  "why": "Swyx's thoughtful take on the role of tech media and how it should balance accountability with technical understanding."
+  "topic": "ai-engineering",
+  "author": "vishal_learner",
+  "via": "sh_reya",
+  "text": "A viewer asked a good question in a comment to my recent Quail video where I walk through a demo of using Quail for evaluating YouTube Short",
+  "why": "Thread start for the Quail evals walkthrough."
  },
  {
   "rank": 47,
   "kept": false,
   "score": 6,
-  "topic": "ai-essays",
-  "author": "WindAddict",
-  "via": "asmartbear",
-  "text": "Really good from @WindAddict The thesis: If the AI \"transformation\" leader at the company isn't wildly disruptive, you're not actually makin",
-  "why": "Pragmatic take on AI transformation in business and the role of AI leadership."
+  "topic": "ai-engineering",
+  "author": "every",
+  "via": null,
+  "text": "Dan predicted that 2026 would be the year of agent-native software and that many apps would end up as \"Claude Code in a trench coat.\" He was",
+  "why": "Dan Shipper on agent-native software, but it's a podcast promo."
  },
  {
   "rank": 48,
   "kept": false,
-  "score": 6,
-  "topic": "builders-craft",
-  "author": "asmartbear",
+  "score": 5,
+  "topic": "econ-progress",
+  "author": "Noahpinion",
   "via": null,
-  "text": "Which customers use the product the most, are the most sticky, are asking for deeper features, are begging to pay you more? That's the ICP. ",
-  "why": "Solid, practical advice on defining an Ideal Customer Persona for builders and founders."
+  "text": "What Posted Dec 31, 2026 at 11:53AM",
+  "why": "Interesting econ paper, but the tweet is mostly hype."
  },
  {
   "rank": 49,
   "kept": false,
-  "score": 6,
-  "topic": "ai-essays",
-  "author": "natolambert",
-  "via": null,
-  "text": "Reflections on my fourth year writing weekly about AI, my role in the ecosystem, and continuing to sharpen the mental knife to master my cra",
-  "why": "Solid retrospective from a consistent AI writer on mastering the craft of technical writing."
+  "score": 5,
+  "topic": "ai-engineering",
+  "author": "beirmug",
+  "via": "HamelHusain",
+  "text": "Best way to wrap up 2026 is to leave my laptop to rest and read and amazing evals book, thanks @HamelHusain for sending me a copy! It's been",
+  "why": "Endorsement of Hamel's evals book, but lacks standalone insight."
  },
  {
   "rank": 50,
   "kept": false,
-  "score": 6,
-  "topic": "econ-progress",
-  "author": "MichaelHReisman",
-  "via": "jasoncrawford",
-  "text": "I've cared about curing aging since I was a kid. I wanted to be a scientist, but by the time I got to college, I realized the biggest bottle",
-  "why": "Interesting initiative on longevity funding, fitting the progress and abundance theme."
+  "score": 5,
+  "topic": "frontier-ai",
+  "author": "GaryMarcus",
+  "via": null,
+  "text": "wow - can anybody else validate this? the Anthropic spyware story just keeps getting worse. Posted Dec 31, 2026 at 2:38AM",
+  "why": "Skepticism on Anthropic's telemetry, but leans into drama."
  },
  {
   "rank": 51,
   "kept": false,
-  "score": 6,
-  "topic": "builders-craft",
-  "author": "nicbstme",
+  "score": 5,
+  "topic": "ai-engineering",
+  "author": "Vtrivedy10",
   "via": null,
-  "text": "I’ve been using Telegram since 2013 and moved most of my family and friends on it. At my previous startup we were using Telegram, not Slack ",
-  "why": "Appreciation for Telegram's product craft and their new open-source speech-to-text model."
+  "text": "this is the repo my agents use & regularly rewrite to explore multi-agent systems research github.com/vtrivedy/swarm… Posted Dec 31, 2026 at",
+  "why": "Repo link for the multi-agent swarm tool."
  },
  {
   "rank": 52,
   "kept": false,
-  "score": 6,
-  "topic": "econ-progress",
-  "author": "WillManidis",
+  "score": 5,
+  "topic": "rationality",
+  "author": "visakanv",
   "via": null,
-  "text": "Krastios-directed technology policy is still so massively underdiscussed as a new frame in which states and corporates can collaborate on ma",
-  "why": "Commentary on the strategic importance of new US technology and space policy frameworks."
+  "text": "Replying to @visakanv on autism and cults x.com/mykola/status/… Posted Dec 31, 2026 at 6:45AM",
+  "why": "Interesting psychology, but a bit niche for his core topics."
  },
  {
   "rank": 53,
   "kept": false,
-  "score": 6,
-  "topic": "builders-craft",
-  "author": "asmartbear",
+  "score": 5,
+  "topic": "ai-engineering",
+  "author": "swyx",
   "via": null,
-  "text": "The IT guy at the hospital found a product called “What's Up Gold” in a magazine he read in the bathroom. And bought it, even though he had ",
-  "why": "Fun anecdote about B2B marketing and understanding how customers actually buy."
+  "text": "@Coding_Career @AIE @Anthropic @vercel @cognition @FireworksAI_HQ @temporal on @latentspace has full slides and the talk at aie sydney laten",
+  "why": "Slides for the AI Theory of Constraints talk."
  },
  {
   "rank": 54,
   "kept": false,
-  "score": 6,
-  "topic": "ai-essays",
-  "author": "GaryMarcus",
-  "via": null,
-  "text": "Ever wonder why the big AI companies need to light so much money on fire? Each new model, often only incrementally better, and with a relati",
-  "why": "Highlights the exponential cost curve of training frontier models, questioning the economic sustainability."
+  "score": 5,
+  "topic": "rationality",
+  "author": "sympractical",
+  "via": "WillManidis",
+  "text": "Replying to @miltonappl3 The argument of the paper is that money is fundamentally a medium for repaying debt to “the center.” Very similar t",
+  "why": "A bit esoteric on theology and debt."
  },
  {
   "rank": 55,
   "kept": false,
-  "score": 6,
-  "topic": "ai-engineering",
-  "author": "every",
+  "score": 5,
+  "topic": "contemplative",
+  "author": "michaelpollan",
   "via": null,
-  "text": "Who checks your AI’s code review? Our free Two-Model Code Review skill asks a second model to challenge the first model’s suggested changes,",
-  "why": "Practical AI engineering workflow using a second model to challenge the first model's code review."
+  "text": "My new podcast with Derek Thompson: Your Brain Is Hiding Something From You derekthompson.org/p/your-brain-i… Posted Dec 30, 2026 at 6:59PM",
+  "why": "Podcast link on psychology."
  },
  {
   "rank": 56,
   "kept": false,
-  "score": 6,
-  "topic": "ai-essays",
-  "author": "every",
-  "via": null,
-  "text": "Can you use AI to build a brand identity? How far can you take it before it becomes too boring and forgettable? As @emmettshine puts it, “Sl",
-  "why": "Interesting exploration of using agentic systems for brand identity and avoiding \"mid\" outputs."
+  "score": 5,
+  "topic": "ai-engineering",
+  "author": "GergelyOrosz",
+  "via": "swyx",
+  "text": "Can you engineer luck in tech? Years ago, @swyx had a theory that you can. He wrote down his mental models, followed it, and... succeeded (I",
+  "why": "Duplicate podcast link."
  },
  {
   "rank": 57,
   "kept": false,
-  "score": 6,
-  "topic": "rationality",
-  "author": "Noahpinion",
+  "score": 5,
+  "topic": "frontier-ai",
+  "author": "erikbryn",
   "via": null,
-  "text": "Yes. If you try to argue with Yarvin, he will never address your arguments directly. He will A) insult you and try to sic a bunch of followe",
-  "why": "Sharp observation on how AI fact-checking dismantles the illusion of esoteric faux-knowledge."
+  "text": "2027 will be an epic year for AI. @mustafasuleyman has been at the forefront of AI since he Co-founded DeepMind in 2010. He he doesn’t hold ",
+  "why": "Duplicate topic on Suleyman predictions."
  },
  {
   "rank": 58,
   "kept": false,
-  "score": 6,
-  "topic": "ai-essays",
-  "author": "defaiscope",
-  "via": "GaryMarcus",
-  "text": "Gary Marcus explains why he thinks Anthropic's growth won't hold up \"They are premised on what I call the trillion pound baby fallacy. My ba",
-  "why": "Skeptical analysis of AI lab revenue projections and the \"trillion pound baby\" scaling fallacy."
+  "score": 4,
+  "topic": "econ-progress",
+  "author": "Nowooski",
+  "via": "Noahpinion",
+  "text": "Nobody wants to hear this but Tesla is the only relevant American auto company, and it doesn’t seem particularly interested in making new ca",
+  "why": "Standard auto industry commentary."
  },
  {
   "rank": 59,
   "kept": false,
-  "score": 5,
-  "topic": "contemplative",
-  "author": "visakanv",
+  "score": 4,
+  "topic": "ai-essays",
+  "author": "Noahpinion",
   "via": null,
-  "text": "i've been thinking about this in relation to like, the trend in superhero movies where you get actors ripped to the point of dehydration and",
-  "why": "Fun observation on fitness and intentional living, but a bit light on deep insight."
+  "text": "The reason the anti-Pangram people are now blatantly lying and throwing around wild accusations is that they pre-committed themselves to an ",
+  "why": "A bit too focused on Twitter drama around AI writing."
  },
  {
   "rank": 60,
   "kept": false,
-  "score": 5,
-  "topic": "builders-craft",
-  "author": "tobi",
-  "via": null,
-  "text": "obligatory try rewrite in blood ( and cosmopolitan! download binary, runs everywhere. linux, mac, windows, arm, x86. h/t @jartine ) github.c",
-  "why": "Cool engineering project, but maybe too niche/brief without more context."
+  "score": 4,
+  "topic": "frontier-ai",
+  "author": "MikeLevin",
+  "via": "DKokotajlo",
+  "text": "I recently had a chance to read “If Anyone Builds It, Everyone Dies” by Yudkowsky and Soares. I’m sold that we in Congress must step in and ",
+  "why": "Political posturing around AI safety."
  },
  {
   "rank": 61,
   "kept": false,
-  "score": 5,
-  "topic": "econ-progress",
-  "author": "JessicaBRiedl",
-  "via": "Noahpinion",
-  "text": "NEW from me. In a guest post for @Noahpinion (big fan!), I offer a 4,000-word deep dive into why its no accident that \"Medicare for all\" has",
-  "why": "Deep dive into healthcare policy, but outside his core focus areas."
+  "score": 4,
+  "topic": "ai-engineering",
+  "author": "swyx",
+  "via": null,
+  "text": "track themes for the first @AIE of 2027 ( aie.london ) have been finalized, covering: • Evals • Graphs • Security • Frontier AI • Sovereign ",
+  "why": "Conference announcement."
  },
  {
   "rank": 62,
   "kept": false,
-  "score": 5,
-  "topic": "ai-essays",
-  "author": "GlobeOpinion",
-  "via": "GaryMarcus",
-  "text": "With AI technology becoming more and more subject to political whim, probably no set of 2027 predictions can be perfect, writes @GaryMarcus ",
-  "why": "Gary Marcus predictions; often repetitive skepticism, but might be worth a skim."
+  "score": 4,
+  "topic": "ai-engineering",
+  "author": "HavenFeng",
+  "via": "naval",
+  "text": "You don’t need Einstein to fold your laundry 😂 So yes, a 35B-A3B model can rival Opus 5.5 and GPT-6 Astra in robot-use. And no, zero demonst",
+  "why": "Hype quote tweet for the robotics agent."
  },
  {
   "rank": 63,
   "kept": false,
-  "score": 5,
+  "score": 4,
   "topic": "builders-craft",
-  "author": "mitsuhiko",
-  "via": null,
-  "text": "If you want to play around with my Bambu 3D printing plugin for Pi Roam, it's here now: github.com/mitsuhiko/pi-3… — completely untested on ",
-  "why": "Niche 3D printing plugin, cool but maybe too specific."
+  "author": "minafahmi",
+  "via": "thesephist",
+  "text": "Stream is the mouse for voice, over 3 years in the making. Thankful to have met @ritwikpavan early on, who's long supported people building ",
+  "why": "Hardware startup podcast promo."
  },
  {
   "rank": 64,
   "kept": false,
-  "score": 5,
+  "score": 3,
   "topic": "frontier-ai",
-  "author": "Noahpinion",
+  "author": "WillManidis",
   "via": null,
-  "text": "China's new AI strategy is just going to be \"steal the models\" Posted Dec 29, 2026 at 11:51PM",
-  "why": "Quick take on the DeepMind leak, but lacks deep analysis."
+  "text": "it’s hard to look at polling numbers around ai and not understand the temptation for both parties to run against it- i just can’t imagine th",
+  "why": "Political dunking on AI regulation."
  },
  {
   "rank": 65,
   "kept": false,
-  "score": 5,
+  "score": 3,
   "topic": "builders-craft",
-  "author": "jrkelly",
+  "author": "PrivatEquityGuy",
   "via": "WillManidis",
-  "text": "Yes, this remains the biggest mistake I see boston-based founders make. DO NOT BOTHER TRYING TO RAISE MONEY FROM BOSTON VCs - just go to SF.",
-  "why": "Practical startup advice, but very specific to Boston/SF VC dynamics."
+  "text": "Recorded in Dallas, I sit down with Kyle Tucker ( @kylehtucker ), founder of Tucker’s Farm, a value-oriented holding company that targets $1",
+  "why": "Finance bro podcast, lacks the calm builder craft vibe."
  },
  {
   "rank": 66,
   "kept": false,
-  "score": 5,
-  "topic": "ai-essays",
-  "author": "TaylorLorenz",
-  "via": "krishnanrohit",
-  "text": "There has never been a documented instance of an AI system developing independent desires, self-awareness, or spontaneous rebellion. emerald",
-  "why": "A straightforward anti-hype statement, but lacks the depth or numbers to score higher."
+  "score": 3,
+  "topic": "econ-progress",
+  "author": "Noahpinion",
+  "via": null,
+  "text": "People are already starting to get bored with this kind of Chinamaxxing slop, but the Chinamaxxers will continue to pump it out like idiots ",
+  "why": "Geopolitical culture war dunking."
  },
  {
   "rank": 67,
   "kept": false,
-  "score": 5,
-  "topic": "frontier-ai",
-  "author": "mkratsios47",
-  "via": "WillManidis",
-  "text": "We are hiring! Come join the Office of the Frontier at the @WhiteHouse . We need technical policy staff with an entrepreneurial mindset who ",
-  "why": "Job posting for US tech policy; relevant but not a substantive essay or insight."
+  "score": 3,
+  "topic": "ai-engineering",
+  "author": "sh_reya",
+  "via": null,
+  "text": "Hamel and I started the evals course because people kept asking us for 1:1 help. We really thought it was going to be a one-time thing :-) B",
+  "why": "Course promo."
  },
  {
   "rank": 68,
   "kept": false,
-  "score": 5,
+  "score": 3,
   "topic": "ai-essays",
-  "author": "edzitron",
-  "via": "WillManidis",
-  "text": "The golden age of grift Posted Dec 29, 2026 at 1:20AM",
-  "why": "Amusing anti-hype data point on AI consulting grift, but lacks deeper analysis."
+  "author": "Grimezsz",
+  "via": "GaryMarcus",
+  "text": "Replying to @bryan_johnson I actually would disagree here.   It’s like Hillary calling the people ‘deplorables’ - leaders need to respect th",
+  "why": "Drama and culture war around AI leaders."
  },
  {
   "rank": 69,
   "kept": false,
-  "score": 5,
-  "topic": "econ-progress",
-  "author": "Lingling_Wei",
-  "via": "Noahpinion",
-  "text": "Trump has now repeatedly said Taiwan is part of China --giving Beijing a rhetorical win it has been chasing since the start of his second te",
-  "why": "Important geopolitical news, but outside his core focus on tech, progress, and learning."
+  "score": 3,
+  "topic": "builders-craft",
+  "author": "awilkinson",
+  "via": null,
+  "text": "AI NERDS: I'd like to buy one of you an NVIDIA DGX Spark... We spend too much time counting beans at Tiny. I want our finance team spending ",
+  "why": "Job posting."
  },
  {
   "rank": 70,
   "kept": false,
-  "score": 5,
-  "topic": "ai-essays",
-  "author": "Goran_Majic",
+  "score": 3,
+  "topic": "rationality",
+  "author": "TheZvi",
   "via": null,
-  "text": "I’ve noticed growing criticism of Yann LeCun, and I feel that it is increasingly crossing the line into personal attacks. In this context, I",
-  "why": "Meta-commentary on AI industry drama and Yann LeCun; a bit too focused on Twitter personalities."
+  "text": "Oh huh algo now does SOMETHING useful if you want to focus on a topic. Watching a football game live? Like a post about it, boom. Monitoring",
+  "why": "Meta-twitter commentary."
  },
  {
   "rank": 71,
   "kept": false,
-  "score": 4,
+  "score": 3,
   "topic": "builders-craft",
-  "author": "devahaz",
-  "via": "anuatluru",
-  "text": "Instead of making recommendation slop lists after you’ve been in a city for five minutes, post a review of someplace you went with actual de",
-  "why": "Good sentiment against engagement bait, but a bit thin on deep insight."
+  "author": "simonsarris",
+  "via": null,
+  "text": "I need lots of selfies and portraits taken with @camera_nocta if you want to help If you haven't tried my camera for both Android and iPhone",
+  "why": "App promo."
  },
  {
   "rank": 72,
   "kept": false,
-  "score": 4,
-  "topic": "econ-progress",
-  "author": "Noahpinion",
+  "score": 2,
+  "topic": "frontier-ai",
+  "author": "WillManidis",
   "via": null,
-  "text": "After going through this debate, I think Bruenig is right on about 50% of his points, and Riedl is right on 50%. This definitely doesn't war",
-  "why": "Too deep into specific political/policy debates and drama."
+  "text": "Dominic is correct here, but even if you believe this is all a Claude/rat directed hit (I don’t) it’s worth noticing how effective the ratio",
+  "why": "Culture war and deep state conspiracy talk."
  },
  {
   "rank": 73,
   "kept": false,
-  "score": 4,
-  "topic": "rationality",
-  "author": "krishnanrohit",
+  "score": 2,
+  "topic": "ai-essays",
+  "author": "GaryMarcus",
   "via": null,
-  "text": "To post on Twitter I've had to learn, at one time or another, evolutionary psychology, evolutionary biology, population genetics, game theor",
-  "why": "Amusing copypasta parody, but not high-signal long-form content."
+  "text": "self-driving is so far from what elon promised you have wonder whether it was a scam. Posted Dec 31, 2026 at 12:17AM",
+  "why": "Pure dunking without substantive analysis."
  },
  {
   "rank": 74,
   "kept": false,
-  "score": 4,
-  "topic": "frontier-ai",
-  "author": "felpix_",
-  "via": "DKokotajlo",
-  "text": "2 months ahead of schedule Posted Dec 29, 2026 at 5:02PM",
-  "why": "Brief commentary on the DeepMind leak; the underlying news is better covered elsewhere."
+  "score": 2,
+  "topic": "econ-progress",
+  "author": "natolambert",
+  "via": null,
+  "text": "Probably wouldn’t have bought it if not $200 off (until 12/31) Posted Dec 30, 2026 at 8:15PM",
+  "why": "Starlink referral promo."
  },
  {
   "rank": 75,
   "kept": false,
-  "score": 3,
-  "topic": "ai-essays",
-  "author": "GaryMarcus",
+  "score": 2,
+  "topic": "tools-for-thought",
+  "author": "fortelabs",
   "via": null,
-  "text": "the majority of things that Elon says with “high confidence” don’t pan out. don’t ask me, ask Grok: Posted Dec 30, 2026 at 2:10AM",
-  "why": "Routine dunking on Elon's timelines; lacks original analysis or deeper insight."
+  "text": "Watch the full video: buff.ly/mIcSfGv Get the free one-page plan: buff.ly/ni7roKc Posted Dec 30, 2026 at 4:43PM",
+  "why": "Video promo."
  },
  {
   "rank": 76,
   "kept": false,
-  "score": 3,
+  "score": 2,
   "topic": "econ-progress",
-  "author": "AndyRob31742734",
-  "via": "Noahpinion",
-  "text": "Absolutely essential reading on the M4A grift by @JessicaBRiedl Posted Dec 29, 2026 at 11:40AM",
-  "why": "Repetitive share of the Medicare for All article."
+  "author": "packyM",
+  "via": null,
+  "text": "if you got all of your presents and you feel like something is still missing, good news. 50% off not boring world subscriptions for the rest",
+  "why": "Newsletter promo."
  },
  {
   "rank": 77,
   "kept": false,
-  "score": 3,
-  "topic": "econ-progress",
-  "author": "Jdavenport723",
-  "via": "Noahpinion",
-  "text": "Absolutely worth taking the time to read. Posted Dec 29, 2026 at 5:40PM",
-  "why": "Repetitive share of the Medicare for All article."
+  "score": 2,
+  "topic": "builders-craft",
+  "author": "WillManidis",
+  "via": null,
+  "text": "Posted Dec 30, 2026 at 2:52PM",
+  "why": "Boat drama."
  },
  {
   "rank": 78,
   "kept": false,
-  "score": 3,
-  "topic": "econ-progress",
-  "author": "JessicaBRiedl",
-  "via": "Noahpinion",
-  "text": "In this Noahpinion guest post, @JessicaBRiedl argues that \"Medicare for All\" isn't a concrete plan yet -- just a slogan that dodges most of ",
-  "why": "Repetitive share of the Medicare for All article."
+  "score": 2,
+  "topic": "ai-essays",
+  "author": "GaryMarcus",
+  "via": null,
+  "text": "if only we could mute Meta and all of its products altogether. Posted Dec 30, 2026 at 2:21PM",
+  "why": "Low-signal dunking."
  },
  {
   "rank": 79,
   "kept": false,
-  "score": 3,
-  "topic": "ai-essays",
-  "author": "GaryMarcus",
-  "via": null,
-  "text": "Most predictions, most accurate (and most frequently maligned). Posted Dec 29, 2026 at 7:36PM",
-  "why": "Self-promotional victory lap on predictions; lacks substantive new analysis."
+  "score": 1,
+  "topic": "econ-progress",
+  "author": "nypost",
+  "via": "Noahpinion",
+  "text": "Lawyer at elite US law firm worked for Chinese intelligence, lured US officials with sex: sources mrf.lu/G5T_p Posted Dec 30, 2026 at 5:35PM",
+  "why": "Politics and news, outside core interests."
  },
  {
   "rank": 80,
   "kept": false,
-  "score": 3,
-  "topic": "contemplative",
-  "author": "themarginalian",
+  "score": 1,
+  "topic": "econ-progress",
+  "author": "Noahpinion",
   "via": null,
-  "text": "If The Marginalian has brought you any joy or solace this year, know that it has endured (and has remained free, ad-free, sponsorship-free, ",
-  "why": "Donation request, not substantive content."
+  "text": "Once again: I don't believe that Trump is a Manchurian Candidate, sent by our enemies to drive America to destruction. BUT, his actions are ",
+  "why": "Pure political rage-bait."
  },
  {
   "rank": 81,
   "kept": false,
-  "score": 3,
+  "score": 1,
   "topic": "econ-progress",
-  "author": "conorsen",
+  "author": "LinkofSunshine",
   "via": "Noahpinion",
-  "text": "“Ultimately, M4A faces a trilemma. Its three goals—1) free care at the point of service without impossibly high taxes, 2) dramatic cost redu",
-  "why": "Repetitive share of the Medicare for All article."
+  "text": "In NYC, robbery of less than $1,000 is essentially not a crime: median time in jail of 0 days and avg jail time of 8 hrs At the minimum, we ",
+  "why": "Crime and politics rage-bait."
  },
  {
   "rank": 82,
   "kept": false,
-  "score": 2,
-  "topic": "rationality",
-  "author": "simonsarris",
-  "via": null,
-  "text": "This anecdote is a whitepill, think of how many chances this guy had to cheer and charm. You can win anon. But if this is not a shitpost and",
-  "why": "Gossip/dunking on a bad date story; lacks substantive insight for his core interests."
- },
- {
-  "rank": 83,
-  "kept": false,
-  "score": 2,
-  "topic": "contemplative",
-  "author": "michaelpollan",
-  "via": null,
-  "text": "podcasts.apple.com/us/podcast/the… Posted Dec 29, 2026 at 9:17PM",
-  "why": "Bare podcast link with no context or framing."
- },
- {
-  "rank": 84,
-  "kept": false,
-  "score": 2,
-  "topic": "rationality",
-  "author": "a_m_mastroianni",
-  "via": null,
-  "text": "unconfirmed rumors that my book is 25% off on Barnes & Noble right now 👀 barnesandnoble.com/w/the-stranges… Posted Dec 29, 2026 at 5:27PM",
-  "why": "Purely promotional book sale tweet."
- },
- {
-  "rank": 85,
-  "kept": false,
-  "score": 2,
-  "topic": "builders-craft",
-  "author": "itsurboyevan",
-  "via": null,
-  "text": "mind if I hype myself a bit? my first full year as a creator was crazy. be me, dude who blogs good no idea if this is a real job publish 94 ",
-  "why": "Creator-economy audience-growth reflection, which falls into his anti-taste."
- },
- {
-  "rank": 86,
-  "kept": false,
-  "score": 2,
-  "topic": "builders-craft",
-  "author": "packyM",
-  "via": null,
-  "text": "made a new AIM for us - NBIM come get your screenname and chat, buddy: nbim.notboring.com Posted Dec 29, 2026 at 3:12PM",
-  "why": "Trivial product plug without substantive insight."
- },
- {
-  "rank": 87,
-  "kept": false,
   "score": 1,
-  "topic": "ai-engineering",
-  "author": "Vtrivedy10",
+  "topic": "rationality",
+  "author": "Noahpinion",
   "via": null,
-  "text": "arxiv.org/pdf/2304.03442 Posted Dec 30, 2026 at 1:49AM",
-  "why": "Bare link with no context or explanation."
+  "text": "Anybody else want to debate me?? Posted Dec 31, 2026 at 1:27AM",
+  "why": "Culture war and political drama."
  }
 ]
